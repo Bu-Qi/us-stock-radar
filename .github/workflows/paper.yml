@@ -1,0 +1,27 @@
+name: Market paper
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,13,23,33,43,53 13-22 * * 1-5'
+  push:
+    paths: ['daily.json','engine.mjs','.github/workflows/paper.yml']
+permissions:
+  contents: write
+concurrency: paper-ledger
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - run: |
+          if test -f engine.mjs; then
+            node engine.mjs
+            git config user.name "radar-bot"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add ledger.json
+            git diff --cached --quiet || (git commit -m "Refresh paper ledger" && git push origin HEAD:main)
+          fi
