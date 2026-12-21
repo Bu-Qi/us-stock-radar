@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-21",
+  "title": "亚洲芯片股走强，美债收益率逼近 5%",
+  "note": "日韩涨幅领先，纳指期货偏强。若美债收益率继续走高且纳指转弱，暂停追涨。指数表现仅作情绪参考，未核实资金净流向。",
+  "markets": [
+    [
+      "沪深 300",
+      -0.08
+    ],
+    [
+      "恒生指数",
+      0.9
+    ],
+    [
+      "日经 225",
+      1.58
+    ],
+    [
+      "韩国 KOSPI",
+      2.72
+    ],
+    [
+      "纳指期货",
+      0.5
+    ],
+    [
+      "标普期货",
+      0.2
+    ]
+  ],
+  "macro": "美国 10 年期国债收益率 4.996%　·　VIX 17.69　·　2 年期暂无核实数据",
+  "stocks": [
+    [
+      "ORCL",
+      "甲骨文",
+      [
+        94,
+        80,
+        90,
+        62
+      ],
+      "AI 基建融资进展缓解部分担忧，仍有债务压力。",
+      "回调后放量收复成交量加权均价（VWAP）",
+      "跌破开盘 15 分钟低点且未收回"
+    ],
+    [
+      "NVDA",
+      "英伟达",
+      [
+        82,
+        96,
+        68,
+        58
+      ],
+      "亚洲芯片股普涨，对华出口限制仍有不确定性。",
+      "半导体 ETF 同步走强并放量突破首 15 分钟高点",
+      "突破失败并跌回 VWAP 下方"
+    ],
+    [
+      "MU",
+      "美光科技",
+      [
+        59,
+        94,
+        56,
+        47
+      ],
+      "财报后反弹，注意抛压延续。",
+      "守住前收盘价且跑赢半导体 ETF",
+      "跌破前收盘价后无法收回"
+    ]
+  ],
+  "sources": [
+    [
+      "亚洲市场",
+      "https://mins.news/zh-Hans/markets?sector=tech"
+    ],
+    [
+      "美股期货",
+      "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82"
+    ],
+    [
+      "美债",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bond-yields-nudge-higher-as-equity-rally-damps-haven-demand-Fkf0iDABwlsyvc1qowTb"
+    ],
+    [
+      "甲骨文",
+      "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12"
+    ],
+    [
+      "芯片政策",
+      "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+    ],
+    [
+      "美光",
+      "https://www.benzinga.com/markets/tech/26/12/64329729/whats-going-on-with-micron-technology-stock-monday-10"
+    ]
+  ]
+}
