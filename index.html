@@ -1,9 +1,9 @@
 <!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>盘前雷达 · US Radar</title>
 <style>
 *{box-sizing:border-box}body{background:#09121c;color:#ebf2fa;font:15px/1.7 system-ui;margin:auto;max-width:1140px;padding:24px;font-variant-numeric:tabular-nums}header,section,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:20px;border-bottom:1px solid #283644}strong{font-size:21px}b,a,output{color:#65e6ca}small,p,footer{color:#a8bbce}article,details,aside{background:#111f2e;border:1px solid #253747;border-radius:16px;padding:20px}h1{font-size:clamp(23px,3vw,34px);line-height:1.35;margin:10px 0}h2{font-size:19px}main{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:24px 0}aside{background:linear-gradient(120deg,#113337,#102032);display:grid;align-content:center}button,input,select{font:inherit;color:inherit;background:#1a3043;border:1px solid #385064;border-radius:9px;padding:7px 13px;max-width:100%}button,summary{cursor:pointer}button:hover,button.primary{background:#67e6ca;color:#052427}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 22px}article{display:flex;flex-direction:column}article p{flex:1}em{font: bold 26px monospace;color:#69ebcf}i{display:block;background:currentColor;height:7px;border-radius:9px;position:absolute;top:45%}.bar{display:grid;grid-template-columns:95px 1fr 70px;line-height:30px}.bar span{position:relative;background:linear-gradient(90deg,transparent 49.6%,#476072 50%,transparent 50.4%)}.bar b{text-align:right;color:inherit}.warn{color:#ffb781}input[type=range]{width:120px;accent-color:#65e6ca;vertical-align:middle}footer{margin:24px 0}a{margin-right:15px}dialog{background:#102333;color:white;border:1px solid #385064;border-radius:16px;width:340px}dialog::backdrop{background:#0009}dialog input{width:100%;margin-bottom:16px}.line{padding:9px 0;border-bottom:1px solid #263b4b}@media(max-width:760px){main,#cards{grid-template-columns:1fr}body{padding:14px}article{padding:16px}}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px;margin-bottom:12px}#auto details{padding:13px;margin-top:10px}#auto h2{margin:14px 0}#auto small{line-height:1.8}</style>
-<header><strong><b>◉</b> 盘前雷达　<small>US RADAR</small></strong><button onclick="location.hash='auto'">自动盘 ↘</button></header><div class="tradingview-widget-container" style="margin-top:14px"><div class="tradingview-widget-container__widget" id="tape"></div><small><a href="https://www.tradingview.com/" target="_blank">TradingView 动态行情 ↗</a>报价可能延迟，成交使用独立数据源。</small></div>
-<article style="margin-top:16px" id="auto"><section><strong>自动模拟盘　<small>USD</small></strong><button onclick="refresh()">刷新账本</button></section><div id="summary"></div><small id="stamp">正在同步…</small><div id=costs></div><div id=signals></div><div id=perf></div><h2>每日复盘</h2><div id="history" style="max-height:360px;overflow:auto"></div><details><summary>成交与胜率规则</summary>初始 $1,000，按美东交易日复利。盘前前 3 只等额分配，支持碎股。开盘 15 分钟后按 5 分钟线开价买入，完整 K 线到达后记账。止损 3%，止盈 5%，同根触及两者优先止损，跳空按开价，剩余收盘退出。双边各 0.05% 滑点，未计佣金与税费。缺行情暂停，未平仓按最近有效收盘价估值。胜率为盈利平仓笔数除以全部平仓笔数。手动账本、文字条件和本地调权不影响自动盘。</details></article>
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:10px;margin-bottom:12px}#auto details{padding:13px;margin-top:10px}#auto h2{margin:14px 0}#auto small{line-height:1.8}.pair{display:grid;grid-template-columns:0.85fr 1fr 1fr;padding:10px 0;border-bottom:1px solid #284055;gap:6px;align-items:center}.pair>*:not(:first-child){text-align:right}.pair>*:last-child{color:#79dfcb}#duel{margin:18px 0}#duel details{padding:12px;margin-top:10px}@media(max-width:580px){.pair{font-size:13px}}</style>
+<header><strong><b>◉</b> 盘前雷达　<small>US RADAR</small></strong><button onclick="location.hash='duel'">双策略 ↘</button></header><div class="tradingview-widget-container" style="margin-top:14px"><div class="tradingview-widget-container__widget" id="tape"></div><small><a href="https://www.tradingview.com/" target="_blank">TradingView 动态行情 ↗</a>报价可能延迟，成交使用独立数据源。</small></div>
+<article id="duel">正在读取双策略账本…</article><article style="margin-top:16px" id="auto"><section><strong>A 定时盘　<small>USD</small></strong><button onclick="refresh()">刷新账本</button></section><div id="summary"></div><small id="stamp">正在同步…</small><div id=costs></div><div id=signals></div><div id=perf></div><h2>每日复盘</h2><div id="history" style="max-height:360px;overflow:auto"></div><details><summary>成交与胜率规则</summary>初始 $1,000，按美东交易日复利。盘前前 3 只等额分配，支持碎股。开盘 15 分钟后按 5 分钟线开价买入，完整 K 线到达后记账。止损 3%，止盈 5%，同根触及两者优先止损，跳空按开价，剩余收盘退出。双边各 0.05% 滑点，未计佣金与税费。缺行情暂停，未平仓按最近有效收盘价估值。胜率为盈利平仓笔数除以全部平仓笔数。手动账本、文字条件和本地调权不影响自动盘。</details></article>
 <main><aside><b id=dateBox>正在读取盘前数据…</b><h1 id=head></h1><p id=note></p><small id=macro></small></aside><article><strong>全球指数 <small> / 涨跌幅</small></strong><div id=bars></div></article></main>
 <section><h2>美股观察名单　<small>1–5 个交易日</small></h2><label>最低分 <select id=cut><option>0</option><option>65</option><option>75</option><option>85</option></select></label></section>
 <details><summary>调整评分权重 · 即时重新排序</summary><section id=weights></section><small>四项主观分按权重加权平均，满分 100。未经回测，分数不代表上涨概率。</small> <button id=reset>恢复默认</button></details>
@@ -54,23 +54,47 @@ controls();rank()
 }).catch(()=>$('dateBox').textContent='快照读取失败，请刷新页面重试')
 const usd=n=>'$'+n.toFixed(2),rate=n=>(n*100).toFixed(2)+'%',win=list=>list.length?rate(list.filter(t=>t.pnl>0).length/list.length)+' ('+list.filter(t=>t.pnl>0).length+'/'+list.length+')':'—'
 const clock=n=>new Date(n*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false})
+function compare(days){
+ const pairs=days.filter(r=>r.signalBook)
+ const body=$('duel')
+ if(!pairs.length){body.textContent='等待后台初始化量价信号盘';return}
+ const last=pairs.at(-1),b=last.signalBook
+ const pnl=t=>t.pnl??(t.mark-t.entry)*t.qty
+ const stat=rows=>{
+ const net=rows.at(-1).equity,closed=rows.flatMap(r=>r.trades.filter(t=>t.exit))
+ return [usd(net),usd(net-1000),rate(net/1000-1),win(closed),rows.at(-1).trades.filter(t=>!t.exit).length+' 只',rows.at(-1).status]
+ }
+ const aStats=stat(pairs),bStats=stat(pairs.map(r=>r.signalBook))
+ const titles=['账户净值','累计盈亏','累计收益率','平仓胜率','持仓','状态']
+ const diff=b.equity-last.equity
+ body.innerHTML='<section><strong>双策略对比</strong><small>各 $1,000 · 独立复利</small></section><div class=pair><small>指标</small><b>A　定时盘</b><b>B　量价盘</b></div>'+titles.map((l,i)=>'<div class=pair><small>'+l+'</small><span>'+esc(aStats[i])+'</span><span>'+esc(bStats[i])+'</span></div>').join('')+'<p>量价盘相对定时盘　<b>'+ (diff>0?'+':'')+usd(diff)+'</b>　共同结算 '+pairs.filter(r=>r.done&&r.signalBook.done).length+' 天</p><details open><summary>每日收益与胜率 · 展开日期查看 B 盘交易</summary>'+pairs.slice().reverse().map((r,i)=>{
+ const book=r.signalBook
+ const line=z=>'<div>'+usd(z.equity-z.capital)+' / '+rate(z.equity/z.capital-1)+'<br><small>胜率 '+win(z.trades.filter(t=>t.exit))+'</small></div>'
+ return '<details '+(i?'':'open')+'><summary>'+esc(r.date)+' · '+(r.done&&book.done?'已结算':'未结算')+'</summary><div class=tiles><div><b>A 定时盘</b>'+line(r)+'</div><div><b>B 量价盘</b>'+line(book)+'</div></div>'+book.symbols.map(s=>{
+ const t=book.trades.find(v=>v.s===s),order=book.orders[s]
+ const info=v=>clock(v.observed)+' · 量速 '+v.ratio.toFixed(2)+' 倍 · 涨跌 '+rate(v.move)+' · 估算成本 '+usd(v.cost)
+ return '<div class=line><b>'+esc(s)+'</b> '+(t?(t.exit?esc(t.reason)+' '+usd(t.exit)+' · '+clock(t.next-(t.reason==='放量偏卖'?300:0)):'持仓 · 标记价 '+usd(t.mark))+'　盈亏 '+usd(pnl(t)):order?(book.done?'缺行情未成交':'买入待确认'):book.done?'未触发':'等待偏买')+'</div>'+(order?'<small>放量偏买 '+info(order.buy)+'</small>':'')+(t?'<p>买入 '+clock(t.at)+'　'+t.qty.toFixed(4)+' 股 × $'+t.entry.toFixed(4)+'　投入 '+usd(t.entry*t.qty)+'　保本价 $'+(t.entry/.9995).toFixed(4)+'</p>':'')+(order?.sell?'<small>放量偏卖 '+info(order.sell)+'</small>':'')
+ }).join('')+'</details>'
+ }).join('')+'</details><details><summary>两个账户如何比较？</summary>A 在美东 09:45 定时买入。B 用成交量与价格推断买卖压力，不能确认机构身份。放量偏买后买入，放量偏卖后卖出，按观察后的下一根 5 分钟线开价模拟，待该线完成记账。每股每天最多买一次，未触发份额留现金。两盘同名单等额分配，止损 3%、止盈 5%、剩余收盘退出，买卖各计 0.05% 滑点。未结算收益含浮盈亏。胜率为盈利平仓笔数占全部平仓笔数，无平仓显示 —。时间为北京时间，日期按美东交易日。</details>'
+}
 function review(days,checked){
+ compare(days)
  const open=days.flatMap(r=>r.trades.filter(t=>!t.exit)),last=days.at(-1)
  const value=open.reduce((a,t)=>a+t.qty*t.mark,0),cost=open.reduce((a,t)=>a+t.qty*t.entry,0)
  const fmt=n=>n.toFixed(4),cash=days.filter(r=>r.equity!=null).at(-1)?.equity??1000
  $('costs').innerHTML='<section><h2>持仓成本</h2><small>现金 '+usd(cash-value)+'　成本 '+usd(cost)+'　市值 '+usd(value)+'　浮盈亏 '+usd(value-cost)+'</small></section>'+(open.length?open.map(t=>'<div class=line><strong>'+esc(t.s)+'</strong> '+fmt(t.qty)+' 股　含滑点成本 $'+fmt(t.entry)+'　投入 '+usd(t.qty*t.entry)+'　估值 '+usd(t.mark*t.qty)+'　保本卖价 $'+fmt(t.entry/.9995)+'<br>标记价 '+usd(t.mark)+' · '+clock(t.next)+'　浮盈亏 '+usd(t.qty*(t.mark-t.entry))+' / '+rate(t.mark/t.entry-1)+'　止损 '+usd(t.entry*.97)+'　止盈 '+usd(t.entry*1.05)+'</div>').join(''):'<small>暂无持仓 · 模拟成交后显示含滑点成本价、保本价和浮动盈亏。</small>')
  const stale=Date.now()/1000-checked>1500
- $('signals').innerHTML='<section><h2>量价观察　<small>'+esc(last?.date||'')+'</small></h2><small>仅供复盘，不触发下单</small></section><div class=tiles>'+(last?.symbols||[]).map(s=>{
+ $('signals').innerHTML='<section><h2>量价观察　<small>'+esc(last?.date||'')+'</small></h2><small>B 量价盘使用 · 不影响 A 盘</small></section><div class=tiles>'+(last?.symbols||[]).map(s=>{
  let a=last.signals?.[s]||{},label=a.label||'等待数据'
  return '<aside><section><strong>'+esc(s)+'</strong><b class="'+(label.includes('卖')?'warn':'')+'">'+esc(label)+'</b></section><small>'+(a.at?'样本截至 '+clock(a.at):'暂无有效盘中样本')+'</small>'+(a.cost?'<p>区间成本估算 '+usd(a.cost)+'<br>样本价 '+usd(a.p)+'　偏离 '+rate(a.p/a.cost-1)+'</p><small>起点 '+clock(a.from)+'</small>':'')+(a.ratio!=null?'<div>量速 '+a.ratio.toFixed(2)+' 倍 · 价格 '+rate(a.move)+'</div>':'')+'</aside>'
  }).join('')+'</div><details><summary>如何判断买卖压力？</summary>至少 5 次有效采样。用累计成交量的增量加权相邻报价中点，估算采样区间市场成本，不能识别机构或实际持仓。最新每分钟成交量达到此前 3–6 个有效区间均值的 1.5 倍，且价格上涨至少 0.2% 并高于估算成本，标记放量偏买；下跌至少 0.2% 且低于成本则偏卖。其余放量记为分歧。阈值未经回测，延迟和漏采可能改变结果。</details>'
  let settled=days.filter(r=>r.done&&r.trades.length),curve=[1000,...settled.map(r=>r.equity)],peak=1000,dd=0
  for(let v of curve){peak=Math.max(peak,v);dd=Math.max(dd,1-v/peak)}
  const min=Math.min(...curve),range=Math.max(...curve)-min||1
- $('perf').innerHTML='<section><h2>结算净值</h2><button id=csv>导出交易 CSV</button></section>'+(settled.length?'<small>盈利日占比 '+rate(settled.filter(r=>r.equity>r.capital).length/settled.length)+'　日末最大回撤 '+rate(dd)+'　'+settled.length+' 个成交日</small><svg viewBox="0 0 600 85" width="100%" aria-label="每日结算净值"><polyline fill="none" stroke="#65e6ca" stroke-width="2" points="'+curve.map((n,i)=>(5+590*i/(curve.length-1))+','+(79-72*(n-min)/range)).join(' ')+'"/></svg><section><small>$1,000 起始</small><b>'+usd(curve.at(-1))+'</b></section>':'<small>首个成交日结算后显示净值曲线和日末最大回撤。</small>')
+ $('perf').innerHTML='<section><h2>结算净值</h2><button id=csv>导出双盘 CSV</button></section>'+(settled.length?'<small>盈利日占比 '+rate(settled.filter(r=>r.equity>r.capital).length/settled.length)+'　日末最大回撤 '+rate(dd)+'　'+settled.length+' 个成交日</small><svg viewBox="0 0 600 85" width="100%" aria-label="每日结算净值"><polyline fill="none" stroke="#65e6ca" stroke-width="2" points="'+curve.map((n,i)=>(5+590*i/(curve.length-1))+','+(79-72*(n-min)/range)).join(' ')+'"/></svg><section><small>$1,000 起始</small><b>'+usd(curve.at(-1))+'</b></section>':'<small>首个成交日结算后显示净值曲线和日末最大回撤。</small>')
  $('csv').onclick=()=>{
- let rows=[['交易日','标的','股数','成本价','投入','卖出或标记价','盈亏','状态','买入北京时间','出场或估值北京时间','日收益率','SPY时段收益率']]
- for(let r of days)for(let t of r.trades)rows.push([r.date,t.s,t.qty,t.entry,t.qty*t.entry,t.exit||t.mark,t.pnl??(t.mark-t.entry)*t.qty,t.reason||'持仓',clock(t.at),clock(t.next),rate(r.equity/r.capital-1),r.spy?rate(r.spy.pct):''])
+ let rows=[['策略','交易日','标的','股数','成本价','投入','卖出或标记价','盈亏','状态','买入北京时间','出场或估值北京时间','日收益率','SPY时段收益率']]
+ for(let r of days)for(let z of [r,r.signalBook].filter(Boolean))for(let t of z.trades)rows.push([z===r?"A":"B",r.date,t.s,t.qty,t.entry,t.qty*t.entry,t.exit||t.mark,t.pnl??(t.mark-t.entry)*t.qty,t.reason||'持仓',clock(t.at),clock(t.next),rate(z.equity/z.capital-1),r.spy?rate(r.spy.pct):''])
  const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.join(',')).join('\n')],{type:'text/csv;charset=utf-8'}));link.download='radar-trades.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
  }
  $('stamp').className=stale?'warn':''
@@ -87,6 +111,6 @@ $('history').innerHTML=days.reverse().map((r,i)=>'<details '+(i?'':'open')+'><su
 let quote=r.quotes?.find(v=>v.s===s);let t=r.trades.find(t=>t.s===s),a=r.reasons?.[s]
 return '<div class=line><b>'+esc(s)+'</b> '+(quote?' '+usd(quote.price)+' · '+esc(quote.source)+' '+esc(typeof quote.time==='number'?clock(quote.time):quote.time)+' ':'')+(t?clock(t.at)+'　'+t.qty.toFixed(4)+' 股　买 '+usd(t.entry)+' → '+esc(t.reason||'估值')+' '+usd(t.exit||t.mark)+'　'+usd(t.pnl??(t.mark-t.entry)*t.qty):'未成交')+'</div>'+(a?'<p>'+esc(a[0])+'<br><small>技术观察 · '+esc(a[1])+'　失效 · '+esc(a[2])+'</small></p>':'')+(t?'<small>成交依据 · 盘前入选，开盘满 15 分钟定时等额买入，未验证文字信号。</small>':'')
 }).join('')+'</details>').join('')||'等待首个交易日'
-}catch{for(let id of ['summary','costs','signals','perf','history'])$(id).replaceChildren();$('stamp').textContent='账本同步失败，已隐藏旧数据，稍后自动重试'}
+}catch{for(let id of ['duel','summary','costs','signals','perf','history'])$(id).replaceChildren();$('stamp').textContent='账本同步失败，已隐藏旧数据，稍后自动重试'}
 }
 refresh();setInterval(refresh,120000)</script></html>
