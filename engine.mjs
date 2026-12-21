@@ -74,10 +74,10 @@ async function quote(s,date){
  }catch(e){console.warn(s,host,e.message)}
  }
 }
-function simulate(row,s,x,start,end){
+function simulate(row,s,x,start,end,order){
  const q=x.indicators.quote[0],ts=x.timestamp||[]
  let trade=row.trades.find(t=>t.s===s)
- const at=start+900
+ const at=order?.buy.at??(start+900)
  for(let t=trade?.next||at;t<end&&t+300<=now;t+=300){
  if(trade?.exit)return
  let i=ts.indexOf(t)
@@ -89,20 +89,41 @@ function simulate(row,s,x,start,end){
  row.trades.push(trade)
  }
  let stop=trade.entry*.97,take=trade.entry*1.05
- let reason=o<=stop?'止损':o>=take?'止盈':l<=stop?'止损':h>=take?'止盈':t+300===end?'收盘':''
+ let reason=order?.sell?.at===t?'放量偏卖':o<=stop?'止损':o>=take?'止盈':l<=stop?'止损':h>=take?'止盈':t+300===end?'收盘':''
  trade.mark=c;trade.next=t+300
  if(reason){
- trade.exit=(reason==='止损'?Math.min(o,stop):reason==='止盈'?Math.max(o,take):c)*.9995
+ trade.exit=(reason==='放量偏卖'?o:reason==='止损'?Math.min(o,stop):reason==='止盈'?Math.max(o,take):c)*.9995
  trade.reason=reason;trade.pnl=(trade.exit-trade.entry)*trade.qty
  return
  }
  }
 }
+function runSignal(row,quotes,start,end,observed){
+ const b=row.signalBook
+ if(b.done)return
+ for(const [i,s] of row.symbols.entries()){
+  const sig=row.signals[s],x=quotes[i],order=b.orders[s]
+  if(order&&x)simulate(b,s,x,start,end,order)
+  const trade=b.trades.find(t=>t.s===s)
+  const at=(Math.floor(observed/300)+1)*300
+  if(!x||at>=end||observed<start||!sig.at||observed-sig.at>1200||sig.at>observed||trade?.exit)continue
+  const action={...sig,sample:sig.at,observed,at}
+  if(!order&&sig.label==='放量偏买') b.orders[s]={buy:action}
+  if(order&&!order.sell&&sig.label==='放量偏卖'&&sig.at>order.buy.sample){
+   if(!trade&&observed<order.buy.at)delete b.orders[s]
+   else order.sell=action
+  }
+ }
+ b.equity=b.capital+b.trades.reduce((a,t)=>a+(t.pnl??(t.mark-t.entry)*t.qty),0)
+ const pending=Object.keys(b.orders).length-b.trades.length
+ b.done=(now>=end+1800||now>=end&&!pending||b.trades.length===row.symbols.length)&&b.trades.every(t=>t.exit)
+ b.status=b.done?(pending?'已结算 · 缺价未成交':b.trades.length?'已结算':'无成交 · 留现金'):now<start?'等待开盘':pending?'等待成交行情':b.trades.some(t=>!t.exit)?'模拟持仓':'等待放量偏买'
+}
 for(const row of days){
- if(row.done&&row.date!==day(now))continue
- if(row.done&&!row.trades.length)continue
+ if(row.done&&row.date!==day(now)&&(!row.signalBook||row.signalBook.done))continue
+ if(row.done&&!row.trades.length&&(!row.signalBook||row.signalBook.done))continue
  const prev=days[days.indexOf(row)-1]
- if(prev&&!prev.done){row.status='等待上一交易日行情补齐';break}
+ if(prev&&(!prev.done||prev.signalBook&&!prev.signalBook.done)){row.status='等待上一交易日行情补齐';break}
  row.capital=prev?.equity??1000
  if(!row.symbols.length){row.done=true;row.equity=row.capital;row.status='空仓';continue}
  const {start,end}=sessionFor(row.date)
@@ -110,8 +131,9 @@ for(const row of days){
  row.reasons=Object.fromEntries(d.stocks.map(([s,n,f,r,t,x])=>[s,[r,t,x]]))
  row.context=d.title
  }
- if(day(now)>row.date&&!row.trades.length){row.status='休市或无成交数据';row.done=true;row.equity=row.capital;continue}
+ if(day(now)>row.date&&!row.trades.length&&!row.signalBook){row.status='休市或无成交数据';row.done=true;row.equity=row.capital;continue}
  if(row.published>=start){row.done=true;row.equity=row.capital;row.status='非盘前发布，跳过';continue}
+ row.signalBook??={capital:prev?.signalBook?.equity??days.slice(0,days.indexOf(row)).reverse().find(r=>r.signalBook)?.signalBook.equity??1000,symbols:row.symbols,trades:[],orders:{}}
  const quotes=await Promise.all([...row.symbols,'SPY'].map(s=>quote(s,row.date)))
  const spy=quotes.pop()
  if(spy){
@@ -125,7 +147,8 @@ for(const row of days){
  row.equity=row.capital+row.trades.reduce((a,t)=>a+(t.pnl??(t.mark-t.entry)*t.qty),0)
  row.done=(row.trades.length===row.symbols.length||now>=end+1800)&&row.trades.every(t=>t.exit)
  row.status=row.done?(row.trades.length<row.symbols.length?'已结算 · 缺行情标的留现金':'已结算'):now<start?'等待开盘':now<start+1200?'等待首根完整成交 K 线':row.trades.length<row.symbols.length||row.trades.some(t=>!t.exit&&t.next+600<now)?'等待缺失行情补齐':'模拟持仓'
- if(!row.done)break
+ runSignal(row,quotes,start,end,Date.now()/1000)
+ if(!row.done||!row.signalBook.done)break
 }
 ledger.checked=Math.floor(now)
 fs.writeFileSync('ledger.json',JSON.stringify(ledger,null,2)+'\n')
