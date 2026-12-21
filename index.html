@@ -102,7 +102,7 @@ function review(days,checked){
 }
 async function refresh(){
 try{
-let res=await fetch('https://raw.githubusercontent.com/Bu-Qi/us-stock-radar/main/ledger.json',{cache:'no-store'})
+let res=await fetch('https://raw.githubusercontent.com/Bu-Qi/us-stock-radar/main/ledger.json?bucket='+Math.floor(Date.now()/120000),{cache:'no-store'})
 if(!res.ok)throw Error()
 let {days,checked}=await res.json(),last=days.at(-1),net=days.filter(r=>r.equity!=null).at(-1)?.equity??1000,closed=days.flatMap(r=>r.trades.filter(t=>t.exit))
 $('summary').innerHTML='<section>'+[['账户净值',usd(net)],['累计盈亏',usd(net-1000)],['累计收益率',rate(net/1000-1)],['平仓胜率',win(closed)]].map(([l,v])=>'<p>'+l+'<br><em>'+v+'</em></p>').join('')+'</section>'
