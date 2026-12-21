@@ -50,7 +50,11 @@ for(const row of days){
  row.capital=prev?.equity??1000
  if(!row.symbols.length){row.done=true;row.equity=row.capital;row.status='空仓';continue}
  const ref=await quote('SPY')
- if(!ref){row.status='基准行情不可用，暂停';break}
+ if(!ref){
+ for(const url of ['https://api.nasdaq.com/api/quote/SPY/chart?assetclass=etf','https://stockanalysis.com/api/symbol/s/SPY/history?range=1D','https://api.nasdaq.com/api/quote/NVDA/chart?assetclass=stocks','https://api.stockanalysis.com/api/symbol/s/NVDA/history?range=1D','https://api.twelvedata.com/time_series?symbol=SPY&interval=5min&apikey=demo']){
+ try{let r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0','Accept':'application/json'},signal:AbortSignal.timeout(6000)});console.log('SPY',r.status,(await r.text()).slice(0,400))}catch(e){console.log('SPY',e.message)}
+ }
+row.status='基准行情不可用，暂停';break}
  const periods=[ref.meta.currentTradingPeriod.regular,...(ref.meta.tradingPeriods?.regular||ref.meta.tradingPeriods||[]).flat()]
  const session=periods.find(z=>z&&day(z.start)===row.date)
  if(!session){
