@@ -8,9 +8,46 @@
         "NVDA",
         "MU"
       ],
-      "trades": [],
+      "trades": [
+        {
+          "source": "Nasdaq",
+          "s": "ORCL",
+          "entry": 122.31902895,
+          "at": 1797864300,
+          "qty": 2.7251142867524645,
+          "mark": 120.99,
+          "next": 1797886800,
+          "exit": 120.929505,
+          "reason": "收盘",
+          "pnl": -3.78661156792971
+        },
+        {
+          "source": "Nasdaq",
+          "s": "NVDA",
+          "entry": 142.22107499999998,
+          "at": 1797864300,
+          "qty": 2.3437689057921505,
+          "mark": 141.475,
+          "next": 1797886800,
+          "exit": 141.40426250000002,
+          "reason": "收盘",
+          "pnl": -1.9144197393622784
+        },
+        {
+          "source": "Nasdaq",
+          "s": "MU",
+          "entry": 800.107854,
+          "at": 1797864300,
+          "qty": 0.4166105002805451,
+          "mark": 800.83,
+          "next": 1797886800,
+          "exit": 800.4295850000001,
+          "reason": "收盘",
+          "pnl": 0.1340365128658073
+        }
+      ],
       "capital": 1000,
-      "status": "等待开盘",
+      "status": "已结算",
       "reasons": {
         "ORCL": [
           "AI 基建融资进展缓解部分担忧，仍有债务压力。",
@@ -33,24 +70,24 @@
         {
           "s": "ORCL",
           "source": "Nasdaq",
-          "price": 124.9,
-          "time": "Dec 21, 2026 8:11 AM ET"
+          "price": 121.3,
+          "time": "Dec 21, 2026 4:32 PM ET"
         },
         {
           "s": "NVDA",
           "source": "Nasdaq",
-          "price": 143.9588,
-          "time": "Dec 21, 2026 8:11 AM ET"
+          "price": 141.67,
+          "time": "Dec 21, 2026 4:31 PM ET"
         },
         {
           "s": "MU",
           "source": "Nasdaq",
-          "price": 807.17,
-          "time": "Dec 21, 2026 8:11 AM ET"
+          "price": 799.36,
+          "time": "Dec 21, 2026 4:31 PM ET"
         }
       ],
-      "equity": 1000,
-      "done": false,
+      "equity": 994.4330052055739,
+      "done": true,
       "samples": {
         "ORCL": [],
         "NVDA": [],
@@ -58,13 +95,13 @@
       },
       "signals": {
         "ORCL": {
-          "label": "等待开盘"
+          "label": "量价数据不足"
         },
         "NVDA": {
-          "label": "等待开盘"
+          "label": "量价数据不足"
         },
         "MU": {
-          "label": "等待开盘"
+          "label": "量价数据不足"
         }
       },
       "signalBook": {
@@ -77,10 +114,15 @@
         "trades": [],
         "orders": {},
         "equity": 1000,
-        "done": false,
-        "status": "等待开盘"
+        "done": true,
+        "status": "无成交 · 留现金"
+      },
+      "spy": {
+        "pct": 0.0015058797760345577,
+        "at": 1797886800,
+        "final": true
       }
     }
   ],
-  "checked": 1797858700
+  "checked": 1797888729
 }
