@@ -95,5 +95,56 @@
       "美光",
       "https://www.benzinga.com/markets/tech/26/12/64329729/whats-going-on-with-micron-technology-stock-monday-10"
     ]
+  ],
+  "news": [
+    [
+      "全球股市",
+      "韩国与日本股市收涨，沪深 300 小幅回落",
+      "韩国市场走强有利于观察存储板块，但不能据此认定美光获得资金净流入。",
+      "Mins",
+      "https://mins.news/zh-Hans/markets?sector=tech"
+    ],
+    [
+      "全球股市",
+      "美股期货走高，科技股领涨",
+      "纳指强于道指，关注开盘后科技板块能否维持相对强度。",
+      "华尔街日报",
+      "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82"
+    ],
+    [
+      "美债汇率",
+      "美国十年期国债收益率接近 5%",
+      "收益率继续走高可能压低成长股估值，是三只候选股的共同风险。",
+      "MarketWatch",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue/card/bond-yields-nudge-higher-as-equity-rally-damps-haven-demand-Fkf0iDABwlsyvc1qowTb"
+    ],
+    [
+      "公司财报",
+      "甲骨文披露 AI 数据中心融资安排",
+      "融资可见度提高有利于项目推进，现有债务再融资仍需单独评估。",
+      "Business Insider",
+      "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12"
+    ],
+    [
+      "行业政策",
+      "美国芯片出口限制引发关注",
+      "英伟达对华销售面临不确定性，亚洲板块上涨不能抵消政策风险。",
+      "The Guardian",
+      "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+    ],
+    [
+      "公司财报",
+      "美光财报后下跌，盘前出现反弹",
+      "反弹可能来自短线回补，需核对股价能否站稳前收。",
+      "Benzinga",
+      "https://www.benzinga.com/markets/tech/26/12/64329729/whats-going-on-with-micron-technology-stock-monday-10"
+    ],
+    [
+      "宏观经济",
+      "本周三关注美国 PCE 通胀数据",
+      "若通胀超预期，美债收益率可能上行，影响科技股估值。",
+      "AP",
+      "https://apnews.com/article/b38ea75d49b6660d3d5aabbbf79791b2"
+    ]
   ]
 }
