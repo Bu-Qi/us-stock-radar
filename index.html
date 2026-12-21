@@ -1,0 +1,44 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>盘前雷达 · US Radar</title>
+<style>
+*{box-sizing:border-box}body{background:#09121c;color:#ebf2fa;font:15px/1.7 system-ui;margin:auto;max-width:1140px;padding:24px;font-variant-numeric:tabular-nums}header,section,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:20px;border-bottom:1px solid #283644}strong{font-size:21px}b,a,output{color:#65e6ca}small,p,footer{color:#a8bbce}article,details,aside{background:#111f2e;border:1px solid #253747;border-radius:16px;padding:20px}h1{font-size:clamp(23px,3vw,34px);line-height:1.35;margin:10px 0}h2{font-size:19px}main{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:24px 0}aside{background:linear-gradient(120deg,#113337,#102032);display:grid;align-content:center}button,input,select{font:inherit;color:inherit;background:#1a3043;border:1px solid #385064;border-radius:9px;padding:7px 13px;max-width:100%}button,summary{cursor:pointer}button:hover,button.primary{background:#67e6ca;color:#052427}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 22px}article{display:flex;flex-direction:column}article p{flex:1}em{font: bold 26px monospace;color:#69ebcf}i{display:block;background:currentColor;height:7px;border-radius:9px;position:absolute;top:45%}.bar{display:grid;grid-template-columns:95px 1fr 70px;line-height:30px}.bar span{position:relative;background:linear-gradient(90deg,transparent 49.6%,#476072 50%,transparent 50.4%)}.bar b{text-align:right;color:inherit}.warn{color:#ffb781}input[type=range]{width:120px;accent-color:#65e6ca;vertical-align:middle}footer{margin:24px 0}a{margin-right:15px}dialog{background:#102333;color:white;border:1px solid #385064;border-radius:16px;width:340px}dialog::backdrop{background:#0009}dialog input{width:100%;margin-bottom:16px}.line{padding:9px 0;border-bottom:1px solid #263b4b}@media(max-width:760px){main,#cards{grid-template-columns:1fr}body{padding:14px}article{padding:16px}}
+</style>
+<header><strong><b>◉</b> 盘前雷达　<small>US RADAR</small></strong><button onclick="location.hash='paper'">模拟账本 ↘</button></header>
+<main><aside><b id=dateBox>正在读取盘前数据…</b><h1 id=head></h1><p id=note></p><small id=macro></small></aside><article><strong>全球指数 <small> / 涨跌幅</small></strong><div id=bars></div></article></main>
+<section><h2>美股观察名单　<small>1–5 个交易日</small></h2><label>最低分 <select id=cut><option>0</option><option>65</option><option>75</option><option>85</option></select></label></section>
+<details><summary>调整评分权重 · 即时重新排序</summary><section id=weights></section><small>四项主观分按权重加权平均，满分 100。未经回测，分数不代表上涨概率。</small> <button id=reset>恢复默认</button></details>
+<div id=cards></div>
+<article id=paper><strong>模拟账本</strong><p id=balance></p><div id=ledger></div><small>初始资金 $1,000 · 手动录入成交价，允许碎股，忽略税费和滑点。仅本浏览器保存，无实盘连接。</small></article>
+<footer>公开资料 · 各市场取样时间不同，非实时行情<p id=links></p></footer>
+<dialog id=modal><form id=trade><h2 id=action></h2><label>成交价（美元）<input id=price type=number required min=0.0001 max=10000000 step=any></label><label id=amountLabel>投入金额（美元）<input id=amount type=number min=0.01 step=.01 required></label><section><button type=button onclick="modal.close()">取消</button><button class=primary>确认模拟</button></section></form></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),today=()=>new Date(Date.now()+28800000).toISOString().slice(0,10)
+let data,book=JSON.parse(localStorage.radarBook||'[]'),defaults=[35,25,25,15],wt=JSON.parse(localStorage.radarWeights||'null')||defaults.slice(),labels=['相对强度','板块联动','事件催化','抗风险'],cash,selected
+function controls(){
+$('weights').innerHTML=labels.map((n,i)=>'<label>'+n+' <input type=range min=0 max=100 value='+wt[i]+'><output>'+wt[i]+'</output></label>').join('')
+document.querySelectorAll('input[type=range]').forEach((el,i)=>el.oninput=()=>{wt[i]=+el.value;el.nextElementSibling.value=wt[i];localStorage.radarWeights=JSON.stringify(wt);rank()})}
+function rank(){
+let sum=wt.reduce((a,b)=>a+b,0)
+let rows=data.stocks.map(([s,n,f,r,t,x])=>({s,n,f,r,t,x,score:Math.round(f.reduce((a,b,i)=>a+b*wt[i],0)/sum)})).filter(o=>o.score>=+$('cut').value).sort((a,b)=>b.score-a.score)
+$('cards').innerHTML=rows.map(({s,n,f,r,t,x,score})=>'<article><section><strong>'+esc(s)+' <small>'+esc(n)+'</small></strong><em>'+score+'</em></section><small>'+f.map((v,i)=>labels[i].slice(0,2)+' '+esc(v)).join(' · ')+'</small><p>'+esc(r)+'</p><div><b>触发　</b>'+esc(t)+'</div><p><span class=warn>失效　</span>'+esc(x)+'</p><button data-symbol="'+esc(s)+'">＋ 模拟买入</button></article>').join('')||(sum?'暂无符合条件的股票，观望。':'请至少设置一个正权重。')
+}
+$('cards').onclick=e=>{if(e.target.dataset.symbol)openTrade(e.target.dataset.symbol)}
+$('reset').onclick=()=>{wt=defaults.slice();delete localStorage.radarWeights;controls();rank()}
+$('cut').onchange=rank
+function draw(){
+let profit=0;cash=1000
+$('ledger').innerHTML=book.map(({s,p,a,d,q,end},i)=>{let gain=q?a*(q/p-1):0;profit+=gain;cash+=q?gain:-a;return '<div class=line><span>'+esc(d)+' · '+esc(s)+'　$'+a.toFixed(2)+' @ '+p+'</span>'+(q?'<b>'+esc(end)+' @ '+q+'　盈亏 $'+gain.toFixed(2)+'</b>':'<button data-i='+i+'>模拟平仓</button>')+'</div>'}).join('')
+$('balance').textContent='可用 $'+cash.toFixed(2)+'　已实现盈亏 $'+profit.toFixed(2)}
+$('ledger').onclick=e=>{if(e.target.dataset.i!=null)openTrade(+e.target.dataset.i)}
+function openTrade(v){selected=v;let buy=typeof v==='string';$('trade').reset();$('action').textContent=buy?'模拟买入 '+v:'模拟平仓 '+book[v].s;$('amountLabel').hidden=$('amount').disabled=!buy;$('amount').max=Math.max(0,cash).toFixed(2);$('modal').showModal()}
+$('trade').onsubmit=e=>{e.preventDefault();let p=+$('price').value,a=+$('amount').value;if(typeof selected==='string'){if(a>cash+1e-8)return alert('余额不足');book.push({s:selected,p,a,d:today()})}else Object.assign(book[selected],{q:p,end:today()});localStorage.radarBook=JSON.stringify(book);$('modal').close();draw()}
+draw()
+fetch('./daily.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+data=d;$('dateBox').textContent=(d.date===today()?'盘前快照':'历史快照 · 请勿当作今日信号')+'　'+d.date+' 北京时间'
+for(let k of ['note','macro'])$(k).textContent=d[k]
+$('head').textContent=d.title
+let max=Math.max(1,...d.markets.map(m=>Math.abs(m[1])))
+$('bars').innerHTML=d.markets.map(([n,v])=>'<div class=bar style="color:'+(v==null?'#abc':v<0?'#ff9286':'#65e6ca')+'"><small>'+esc(n)+'</small><span><i style="'+(v<0?'right':'left')+':50%;width:'+Math.abs(v)*49/max+'%"></i></span><b>'+(v==null?'—':(v>0?'+':'')+v.toFixed(2)+'%')+'</b></div>').join('')
+for(let [n,url] of d.sources)if(url.startsWith('https://')){let a=document.createElement('a');a.href=url;a.textContent=n;a.target='_blank';a.rel='noopener noreferrer';$('links').append(a)}
+controls();rank()
+}).catch(()=>$('dateBox').textContent='快照读取失败，请刷新页面重试')
+</script></html>
