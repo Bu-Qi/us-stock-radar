@@ -8,7 +8,35 @@ const symbols=[...new Set(d.stocks.map(x=>x[0]).filter(s=>/^[A-Z][A-Z.]{0,8}$/.t
 const days=ledger.days
 if(d.date===day(now)&&!days.some(x=>x.date===d.date)&&now<=Date.parse(d.date+'T21:00Z')/1000)
  days.push({date:d.date,published,symbols,trades:[]})
-async function quote(s){
+function sessionFor(date){
+ const base=Date.parse(date+'T12:00Z')
+ const hour=Number(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',hour:'2-digit'}).format(base))
+ const start=base/1000+(9.5-hour)*3600
+ return {start,end:start+(['2026-12-24','2027-11-26','2028-07-03','2028-11-24'].includes(date)?3.5:6.5)*3600}
+}
+async function quote(s,date){
+ try{
+ const r=await fetch('https://api.nasdaq.com/api/quote/'+s+'/chart?assetclass=stocks',{headers:{'User-Agent':'Mozilla/5.0',Accept:'application/json'},signal:AbortSignal.timeout(9000)})
+ const x=(await r.json()).data
+ const {start,end}=sessionFor(date)
+ const buckets=new Map()
+ for(const pt of x.chart){
+ const m=pt.z.dateTime.match(/(\d+):(\d\d)\s*(AM|PM)/i)
+ if(!m||day(pt.x/1000)!==date||!(pt.y>0))continue
+ const t=start+((+m[1]%12+(m[3].toUpperCase()==='PM'?12:0))*60+Number(m[2])-570)*60
+ if(t<start||t>=end||t>now)continue
+ const k=Math.floor(t/300)*300
+ if(!buckets.has(k))buckets.set(k,[])
+ buckets.get(k).push(Number(pt.y))
+ }
+ const q={open:[],high:[],low:[],close:[],volume:[]}
+ for(const list of buckets.values()){
+ q.open.push(list[0]);q.high.push(Math.max(...list));q.low.push(Math.min(...list));q.close.push(list.at(-1));q.volume.push(list.length)
+ }
+ const price=Number(x.lastSalePrice.replace(/[$,]/g,''))
+ if((now<start+300||buckets.size)&&price>0)return {meta:{regularMarketPrice:price,regularMarketTime:x.timeAsOf,provider:'Nasdaq'},timestamp:[...buckets.keys()],indicators:{quote:[q]}}
+ }catch(e){console.warn(s,e.message)}
+
  for(const host of ['query1','query2']){
  try{
  let r=await fetch('https://'+host+'.finance.yahoo.com/v8/finance/chart/'+s+'?interval=5m&range=5d&includePrePost=false',{headers:{'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36'},signal:AbortSignal.timeout(8000)})
@@ -49,27 +77,19 @@ for(const row of days){
  if(prev&&!prev.done)break
  row.capital=prev?.equity??1000
  if(!row.symbols.length){row.done=true;row.equity=row.capital;row.status='空仓';continue}
- const ref=await quote('SPY')
- if(!ref){
- for(const url of ['https://api.nasdaq.com/api/quote/SPY/chart?assetclass=etf','https://stockanalysis.com/api/symbol/s/SPY/history?range=1D','https://api.nasdaq.com/api/quote/NVDA/chart?assetclass=stocks','https://api.stockanalysis.com/api/symbol/s/NVDA/history?range=1D','https://api.twelvedata.com/time_series?symbol=SPY&interval=5min&apikey=demo']){
- try{let r=await fetch(url,{headers:{'User-Agent':'Mozilla/5.0','Accept':'application/json'},signal:AbortSignal.timeout(6000)});console.log('SPY',r.status,(await r.text()).slice(0,400))}catch(e){console.log('SPY',e.message)}
+ const {start,end}=sessionFor(row.date)
+ if(row.date===d.date&&!row.reasons&&row.published===published){
+ row.reasons=Object.fromEntries(d.stocks.map(([s,n,f,r,t,x])=>[s,[r,t,x]]))
+ row.context=d.title
  }
-row.status='基准行情不可用，暂停';break}
- const periods=[ref.meta.currentTradingPeriod.regular,...(ref.meta.tradingPeriods?.regular||ref.meta.tradingPeriods||[]).flat()]
- const session=periods.find(z=>z&&day(z.start)===row.date)
- if(!session){
- row.status='等待交易时段确认'
- if(!row.trades.length&&day(now)>row.date&&!ref.timestamp?.some(t=>day(t)===row.date)){row.done=true;row.equity=row.capital;row.status='休市或行情缺失，跳过'}
- break
- }
- const {start,end}=session
+ if(day(now)>row.date&&!row.trades.length){row.status='休市或无成交数据';row.done=true;row.equity=row.capital;continue}
  if(row.published>=start){row.done=true;row.equity=row.capital;row.status='非盘前发布，跳过';continue}
- const quotes=await Promise.all(row.symbols.map(quote))
- row.quotes=quotes.map((x,i)=>x?{s:row.symbols[i],price:x.meta.regularMarketPrice,time:x.meta.regularMarketTime}:null).filter(Boolean)
+ const quotes=await Promise.all(row.symbols.map(s=>quote(s,row.date)))
+ row.quotes=quotes.map((x,i)=>x?{s:row.symbols[i],source:x.meta.provider||"Yahoo",price:x.meta.regularMarketPrice,time:x.meta.regularMarketTime}:null).filter(Boolean)
  quotes.forEach((x,i)=>{if(x)simulate(row,row.symbols[i],x,start,end)})
  row.equity=row.capital+row.trades.reduce((a,t)=>a+(t.pnl??(t.mark-t.entry)*t.qty),0)
  row.done=row.trades.length===row.symbols.length&&row.trades.every(t=>t.exit)
- row.status=row.done?'已结算':now<start+1200?'等待首根完整成交 K 线':row.trades.length<row.symbols.length||row.trades.some(t=>!t.exit&&t.next+600<now)?'等待缺失行情补齐':'模拟持仓'
+ row.status=row.done?'已结算':now<start?'等待开盘':now<start+1200?'等待首根完整成交 K 线':row.trades.length<row.symbols.length||row.trades.some(t=>!t.exit&&t.next+600<now)?'等待缺失行情补齐':'模拟持仓'
  if(!row.done)break
 }
 ledger.checked=Math.floor(now)
