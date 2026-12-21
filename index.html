@@ -2,12 +2,13 @@
 <style>
 *{box-sizing:border-box}body{background:#09121c;color:#ebf2fa;font:15px/1.7 system-ui;margin:auto;max-width:1140px;padding:24px;font-variant-numeric:tabular-nums}header,section,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:20px;border-bottom:1px solid #283644}strong{font-size:21px}b,a,output{color:#65e6ca}small,p,footer{color:#a8bbce}article,details,aside{background:#111f2e;border:1px solid #253747;border-radius:16px;padding:20px}h1{font-size:clamp(23px,3vw,34px);line-height:1.35;margin:10px 0}h2{font-size:19px}main{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:24px 0}aside{background:linear-gradient(120deg,#113337,#102032);display:grid;align-content:center}button,input,select{font:inherit;color:inherit;background:#1a3043;border:1px solid #385064;border-radius:9px;padding:7px 13px;max-width:100%}button,summary{cursor:pointer}button:hover,button.primary{background:#67e6ca;color:#052427}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 22px}article{display:flex;flex-direction:column}article p{flex:1}em{font: bold 26px monospace;color:#69ebcf}i{display:block;background:currentColor;height:7px;border-radius:9px;position:absolute;top:45%}.bar{display:grid;grid-template-columns:95px 1fr 70px;line-height:30px}.bar span{position:relative;background:linear-gradient(90deg,transparent 49.6%,#476072 50%,transparent 50.4%)}.bar b{text-align:right;color:inherit}.warn{color:#ffb781}input[type=range]{width:120px;accent-color:#65e6ca;vertical-align:middle}footer{margin:24px 0}a{margin-right:15px}dialog{background:#102333;color:white;border:1px solid #385064;border-radius:16px;width:340px}dialog::backdrop{background:#0009}dialog input{width:100%;margin-bottom:16px}.line{padding:9px 0;border-bottom:1px solid #263b4b}@media(max-width:760px){main,#cards{grid-template-columns:1fr}body{padding:14px}article{padding:16px}}
 </style>
-<header><strong><b>◉</b> 盘前雷达　<small>US RADAR</small></strong><button onclick="location.hash='paper'">模拟账本 ↘</button></header>
+<header><strong><b>◉</b> 盘前雷达　<small>US RADAR</small></strong><button onclick="location.hash='auto'">自动盘 ↘</button></header><div class="tradingview-widget-container" style="margin-top:14px"><div class="tradingview-widget-container__widget" id="tape"></div><small><a href="https://www.tradingview.com/" target="_blank">TradingView 动态行情 ↗</a>报价可能延迟，成交使用独立数据源。</small></div>
+<article style="margin-top:16px" id="auto"><section><strong>自动模拟盘　<small>USD</small></strong><button onclick="refresh()">刷新账本</button></section><div id="summary"></div><small id="stamp">正在同步…</small><div id="history" style="max-height:360px;overflow:auto"></div><details><summary>成交与胜率规则</summary>初始 $1,000，按美东交易日复利。盘前前 3 只等额分配，支持碎股。开盘 15 分钟后按 5 分钟线开价买入，完整 K 线到达后记账。止损 3%，止盈 5%，同根触及两者优先止损，跳空按开价，剩余收盘退出。双边各 0.05% 滑点，未计佣金与税费。缺行情暂停，未平仓按最近有效收盘价估值。胜率为盈利平仓笔数除以全部平仓笔数。手动账本、文字条件和本地调权不影响自动盘。</details></article>
 <main><aside><b id=dateBox>正在读取盘前数据…</b><h1 id=head></h1><p id=note></p><small id=macro></small></aside><article><strong>全球指数 <small> / 涨跌幅</small></strong><div id=bars></div></article></main>
 <section><h2>美股观察名单　<small>1–5 个交易日</small></h2><label>最低分 <select id=cut><option>0</option><option>65</option><option>75</option><option>85</option></select></label></section>
 <details><summary>调整评分权重 · 即时重新排序</summary><section id=weights></section><small>四项主观分按权重加权平均，满分 100。未经回测，分数不代表上涨概率。</small> <button id=reset>恢复默认</button></details>
 <div id=cards></div>
-<article id=paper><strong>模拟账本</strong><p id=balance></p><div id=ledger></div><small>初始资金 $1,000 · 手动录入成交价，允许碎股，忽略税费和滑点。仅本浏览器保存，无实盘连接。</small></article>
+<article style="margin-bottom:18px"><section><h2>市场资讯　<small id=nd></small></h2><select aria-label="资讯分类" id=category><option value="">全部类别</option></select></section><div id=stories></div></article><article id=paper><strong>手动模拟账本</strong><p id=balance></p><div id=ledger></div><small>初始资金 $1,000 · 手动录入成交价，允许碎股，忽略税费和滑点。仅本浏览器保存，无实盘连接。</small></article>
 <footer>公开资料 · 各市场取样时间不同，非实时行情<p id=links></p></footer>
 <dialog id=modal><form id=trade><h2 id=action></h2><label>成交价（美元）<input id=price type=number required min=0.0001 max=10000000 step=any></label><label id=amountLabel>投入金额（美元）<input id=amount type=number min=0.01 step=.01 required></label><section><button type=button onclick="modal.close()">取消</button><button class=primary>确认模拟</button></section></form></dialog>
 <script>
@@ -33,7 +34,17 @@ function openTrade(v){selected=v;let buy=typeof v==='string';$('trade').reset();
 $('trade').onsubmit=e=>{e.preventDefault();let p=+$('price').value,a=+$('amount').value;if(typeof selected==='string'){if(a>cash+1e-8)return alert('余额不足');book.push({s:selected,p,a,d:today()})}else Object.assign(book[selected],{q:p,end:today()});localStorage.radarBook=JSON.stringify(book);$('modal').close();draw()}
 draw()
 fetch('./daily.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-data=d;$('dateBox').textContent=(d.date===today()?'盘前快照':'历史快照 · 请勿当作今日信号')+'　'+d.date+' 北京时间'
+data=d;$('nd').textContent=d.date;let news=d.news||[]
+for(let category of new Set(news.map(a=>a[0])))$('category').add(new Option(category,category))
+function stories(){
+$('stories').innerHTML=news.filter(a=>!$('category').value||a[0]===$('category').value).map(([c,n,r,m,u])=>'<div style="padding:12px 0;border-top:1px solid #334154"><small>'+esc(c)+'　</small><strong style="font-size:16px">'+esc(n)+'</strong><p style="margin:4px 0">'+esc(r)+'</p>'+(u.startsWith('https://')?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(m)+' ↗</a>':'')+'</div>').join('')||'本期暂无已核实的资讯'
+}
+$('category').onchange=stories;stories();let tag=document.createElement('script')
+tag.src='https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js'
+tag.async=true
+tag.textContent=JSON.stringify({symbols:[...new Set([...d.stocks.map(a=>a[0]),'SPY','QQQ'])].map(s=>({proName:({ORCL:'NYSE:',MU:'NASDAQ:',NVDA:'NASDAQ:',SPY:'AMEX:',QQQ:'NASDAQ:'}[s]||'')+s,title:s})),colorTheme:'dark',locale:'zh_CN',displayMode:'adaptive',showSymbolLogo:true})
+tag.onerror=()=>$('tape').textContent='行情组件暂不可用'
+$('tape').parentNode.append(tag);$('dateBox').textContent=(d.date===today()?'盘前快照':'历史快照 · 请勿当作今日信号')+'　'+d.date+' 北京时间'
 for(let k of ['note','macro'])$(k).textContent=d[k]
 $('head').textContent=d.title
 let max=Math.max(1,...d.markets.map(m=>Math.abs(m[1])))
@@ -41,4 +52,19 @@ $('bars').innerHTML=d.markets.map(([n,v])=>'<div class=bar style="color:'+(v==nu
 for(let [n,url] of d.sources)if(url.startsWith('https://')){let a=document.createElement('a');a.href=url;a.textContent=n;a.target='_blank';a.rel='noopener noreferrer';$('links').append(a)}
 controls();rank()
 }).catch(()=>$('dateBox').textContent='快照读取失败，请刷新页面重试')
-</script></html>
+const usd=n=>'$'+n.toFixed(2),rate=n=>(n*100).toFixed(2)+'%',win=list=>list.length?rate(list.filter(t=>t.pnl>0).length/list.length)+' ('+list.filter(t=>t.pnl>0).length+'/'+list.length+')':'—'
+const clock=n=>new Date(n*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false})
+async function refresh(){
+try{
+let res=await fetch('https://raw.githubusercontent.com/Bu-Qi/us-stock-radar/main/ledger.json',{cache:'no-store'})
+if(!res.ok)throw Error()
+let {days,checked}=await res.json(),last=days.at(-1),net=last?.equity??last?.capital??1000,closed=days.flatMap(r=>r.trades.filter(t=>t.exit))
+$('summary').innerHTML='<section>'+[['账户净值',usd(net)],['累计盈亏',usd(net-1000)],['累计收益率',rate(net/1000-1)],['平仓胜率',win(closed)]].map(([l,v])=>'<p>'+l+'<br><em>'+v+'</em></p>').join('')+'</section>'
+$('stamp').textContent='后台检查于 '+clock(checked)+' 北京时间 · 计划每 10 分钟检查，可能延迟'
+$('history').innerHTML=days.reverse().map((r,i)=>'<details '+(i?'':'open')+'><summary>'+esc(r.date)+'　'+esc(r.status)+'　'+(r.trades.length?'盈亏 '+usd(r.equity-r.capital)+'　收益 '+rate(r.equity/r.capital-1):'暂无成交')+'　胜率 '+win(r.trades.filter(t=>t.exit))+'</summary><small>'+esc(r.context||'')+'</small>'+r.symbols.map(s=>{
+let quote=r.quotes?.find(v=>v.s===s);let t=r.trades.find(t=>t.s===s),a=r.reasons?.[s]
+return '<div class=line><b>'+esc(s)+'</b> '+(quote?' '+usd(quote.price)+' · '+esc(quote.source)+' '+esc(typeof quote.time==='number'?clock(quote.time):quote.time)+' ':'')+(t?clock(t.at)+'　'+t.qty.toFixed(4)+' 股　买 '+usd(t.entry)+' → '+esc(t.reason||'估值')+' '+usd(t.exit||t.mark)+'　'+usd(t.pnl??(t.mark-t.entry)*t.qty):'未成交')+'</div>'+(a?'<p>'+esc(a[0])+'<br><small>技术观察 · '+esc(a[1])+'　失效 · '+esc(a[2])+'</small></p>':'')+(t?'<small>成交依据 · 盘前入选，开盘满 15 分钟定时等额买入，未验证文字信号。</small>':'')
+}).join('')+'</details>').join('')||'等待首个交易日'
+}catch{$('stamp').textContent='账本同步失败，现有数字可能过期，稍后自动重试'}
+}
+refresh();setInterval(refresh,120000)</script></html>
