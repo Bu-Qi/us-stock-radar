@@ -33,25 +33,41 @@
         {
           "s": "ORCL",
           "source": "Nasdaq",
-          "price": 124.9,
-          "time": "Dec 21, 2026 8:02 AM ET"
+          "price": 124.85,
+          "time": "Dec 21, 2026 8:07 AM ET"
         },
         {
           "s": "NVDA",
           "source": "Nasdaq",
-          "price": 143.68,
-          "time": "Dec 21, 2026 8:02 AM ET"
+          "price": 143.71,
+          "time": "Dec 21, 2026 8:07 AM ET"
         },
         {
           "s": "MU",
           "source": "Nasdaq",
-          "price": 806.3255,
-          "time": "Dec 21, 2026 8:02 AM ET"
+          "price": 807.4881,
+          "time": "Dec 21, 2026 8:07 AM ET"
         }
       ],
       "equity": 1000,
-      "done": false
+      "done": false,
+      "samples": {
+        "ORCL": [],
+        "NVDA": [],
+        "MU": []
+      },
+      "signals": {
+        "ORCL": {
+          "label": "等待开盘"
+        },
+        "NVDA": {
+          "label": "等待开盘"
+        },
+        "MU": {
+          "label": "等待开盘"
+        }
+      }
     }
   ],
-  "checked": 1797858173
+  "checked": 1797858476
 }
