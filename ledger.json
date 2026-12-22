@@ -129,7 +129,17 @@
       "symbols": [
         "XOM"
       ],
-      "trades": [],
+      "trades": [
+        {
+          "source": "Nasdaq",
+          "s": "XOM",
+          "entry": 158.70931499999998,
+          "at": 1797950700,
+          "qty": 6.265750722984181,
+          "mark": 158.82,
+          "next": 1797968700
+        }
+      ],
       "capital": 994.4330052055739,
       "reasons": {
         "XOM": [
@@ -148,28 +158,43 @@
         "orders": {},
         "equity": 1000,
         "done": false,
-        "status": "等待开盘"
+        "status": "等待放量偏买"
       },
       "samples": {
-        "XOM": []
+        "XOM": [
+          {
+            "at": 1797968880,
+            "v": 6317194,
+            "p": 158.855
+          }
+        ]
       },
       "signals": {
         "XOM": {
-          "label": "等待开盘"
+          "at": 1797968880,
+          "from": 1797968880,
+          "cost": null,
+          "p": 158.855,
+          "label": "积累成交量样本"
         }
       },
       "quotes": [
         {
           "s": "XOM",
           "source": "Nasdaq",
-          "price": 158.61,
-          "time": "Dec 22, 2026 7:22 AM ET"
+          "price": 158.855,
+          "time": "Dec 22, 2026 2:48 PM ET"
         }
       ],
-      "equity": 994.4330052055739,
+      "equity": 995.1265298243475,
       "done": false,
-      "status": "等待开盘"
+      "status": "模拟持仓",
+      "spy": {
+        "pct": 0.00026806150293134934,
+        "at": 1797968700,
+        "final": false
+      }
     }
   ],
-  "checked": 1797942137
+  "checked": 1797968939
 }
