@@ -201,7 +201,17 @@
       "symbols": [
         "NTES"
       ],
-      "trades": [],
+      "trades": [
+        {
+          "source": "Nasdaq",
+          "s": "NTES",
+          "entry": 111.50072249999998,
+          "at": 1798037100,
+          "qty": 8.91251803378017,
+          "mark": 110.47,
+          "next": 1798053900
+        }
+      ],
       "capital": 993.7522000607682,
       "reasons": {
         "NTES": [
@@ -220,28 +230,43 @@
         "orders": {},
         "equity": 1000,
         "done": false,
-        "status": "等待开盘"
+        "status": "等待放量偏买"
       },
       "samples": {
-        "NTES": []
+        "NTES": [
+          {
+            "at": 1798054080,
+            "v": 368679,
+            "p": 110.39
+          }
+        ]
       },
       "signals": {
         "NTES": {
-          "label": "等待开盘"
+          "at": 1798054080,
+          "from": 1798054080,
+          "cost": null,
+          "p": 110.39,
+          "label": "积累成交量样本"
         }
       },
       "quotes": [
         {
           "s": "NTES",
           "source": "Nasdaq",
-          "price": 111.9925,
-          "time": "Dec 23, 2026 7:22 AM ET"
+          "price": 110.39,
+          "time": "Dec 23, 2026 2:28 PM ET"
         }
       ],
-      "equity": 993.7522000607682,
+      "equity": 984.5658671916955,
       "done": false,
-      "status": "等待开盘"
+      "status": "模拟持仓",
+      "spy": {
+        "pct": 0.002683177263019587,
+        "at": 1798053900,
+        "final": false
+      }
     }
   ],
-  "checked": 1798028741
+  "checked": 1798054100
 }
