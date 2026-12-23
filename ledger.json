@@ -229,8 +229,8 @@
         "trades": [],
         "orders": {},
         "equity": 1000,
-        "done": false,
-        "status": "等待放量偏买"
+        "done": true,
+        "status": "无成交 · 留现金"
       },
       "samples": {
         "NTES": [
@@ -243,30 +243,20 @@
       },
       "signals": {
         "NTES": {
-          "at": 1798054080,
-          "from": 1798054080,
-          "cost": null,
-          "p": 110.39,
-          "label": "积累成交量样本"
+          "label": "量价数据不足",
+          "at": 1798054080
         }
       },
-      "quotes": [
-        {
-          "s": "NTES",
-          "source": "Nasdaq",
-          "price": 110.39,
-          "time": "Dec 23, 2026 2:28 PM ET"
-        }
-      ],
+      "quotes": [],
       "equity": 984.5658671916955,
       "done": false,
-      "status": "模拟持仓",
+      "status": "等待缺失行情补齐",
       "spy": {
-        "pct": 0.002683177263019587,
-        "at": 1798053900,
-        "final": false
+        "pct": 0.005503532117627774,
+        "at": 1798059600,
+        "final": true
       }
     }
   ],
-  "checked": 1798054100
+  "checked": 1798069726
 }
