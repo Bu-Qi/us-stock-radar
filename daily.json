@@ -1,226 +1,235 @@
 {
-  "date": "2026-12-22",
-  "title": "芯片股承压，能源股逆势走强",
-  "note": "12 月 22 日美股正常开市，北京时间 22:30 开盘。所列亚洲指数收盘仅恒指微涨，恒生科技跌 2.66%。沪深成交 1.43 万亿元，较前日多 741 亿元，A 股逾 4400 股下跌。韩股外资净卖出约 1.13 万亿韩元。美股 21 日纽交所、纳斯达克及 NYSE American 的普通股和 ADR 中 2732 涨、2406 跌，但 52 周新低 191 家，多于新高 71 家。北京时间 20:10，纳指100期货比标普500期货多跌 0.84 个百分点，芯片出口法案打压科技股。能源股盘前走强，但沙特出口增加可能限制油价涨幅。美股盘前全市场涨跌家数和机构净流向未核实。",
+  "date": "2026-12-23",
+  "title": "标普期货小涨，通胀数据公布前关注网易",
+  "note": "12 月 23 日美股正常开市，北京时间 22:30 开盘。美东 24 日 13:00 提前收盘，25 日休市。北京时间 20:14，标普500、纳指100的 2027 年 3 月期货均小涨，VIX 也略降，风险偏好温和回升。最强反证是美债 10 年期收益率仍在 5% 上方，21:30 的通胀数据可能扭转走势。美股 22 日纽交所、纳斯达克及 NYSE American 普通股和 ADR 共 2255 涨、2868 跌，今日盘前全市场广度与机构净买卖未核实。亚洲收盘分化，沪深成交 13110 亿元，较前日少 1230 亿元，沪深京共 715 涨、4814 跌。日本芯片股承压，东证主板 712 涨、764 跌。恒指反弹但南向净卖出，韩股 681 涨、189 跌，机构净买入约 9596 亿韩元。韩联社和韩国中央日报对外资现货净买卖方向报道不一，暂不据此判断。指数涨跌仅反映情绪，不能等同于资金净流入。",
   "markets": [
     [
       "沪深 300",
-      -0.78
+      -0.68
     ],
     [
       "恒生指数",
-      0.07
+      1.63
     ],
     [
       "日经 225",
-      -0.69
+      -1.34
     ],
     [
       "韩国 KOSPI",
-      -2.21
+      0.97
     ],
     [
       "纳指期货",
-      -1.19
+      0.06
     ],
     [
       "标普期货",
-      -0.35
+      0.21
     ]
   ],
-  "macro": "北京时间 19:39，美债 2 年期 4.858%、10 年期 5.017%，较美国财政部 12 月 21 日曲线（4.86%、5.02%）分别约低 0.2、0.3 个基点，口径和精度有差异，均接近持平。20:05 VIX 17.72，较 Cboe 前收升 0.46 点。20:10 美元指数 106.15，WTI 2 月期货 82.74 美元/桶（+1.31%）。",
+  "macro": "美国财政部 12 月 22 日曲线显示，2 年期美债收益率 4.85%（日降 1 个基点），10 年期 5.02%（持平）。北京时间 23 日 18:06 发布的 CNBC 转述报道分别为 4.845%、5.017%，比上述曲线约低 0.5、0.3 个基点，报价时点和精度不同。20:09 VIX 17.20，较前收低 0.15 点。20:14 美元指数 106.322（+0.20%），WTI 2027 年 2 月期货 81.76 美元/桶（−3.06%）。期货及美元报价约延迟 10 分钟，VIX 约延迟 15 分钟。",
   "stocks": [
     [
-      "XOM",
-      "埃克森美孚",
+      "NTES",
+      "网易",
       [
-        85,
-        87,
-        72,
-        62
+        86,
+        80,
+        65,
+        54
       ],
-      "未来 1 至 5 个交易日观察油价上涨能否带动上游盈利预期。北京时间 20:19–20:20，XOM 盘前涨 1.82%，同期能源 ETF（XLE）涨 1.41%，标普 ETF（SPY）跌 0.36%。公司 12 月 1 日预计 2027 年上游日产量约 500 万桶油当量。反证是沙特出口增加，若航运风险缓解，油价和股价可能同步回吐。盘前成交有限，开盘后技术条件尚未验证。",
-      "美东 9:45 后，XOM 的 5 分钟收盘价突破开盘 15 分钟高点且高于当日成交量加权均价（VWAP），该根成交量超过开盘后首三根 5 分钟线的平均成交量，同时 XLE 涨幅高于 SPY。",
-      "XOM 连续两根 5 分钟线收在开盘 15 分钟低点下方，或 WTI 2 月合约回落至前收参考价 81.67 美元以下，取消观察。"
+      "未来 1 至 5 个交易日观察港股游戏板块涨势能否延续到美股。网易港股涨 5.14%，跑赢恒生科技 3.82 个百分点。美股盘前北京时间 20:00 报 111.92 美元，较前收 108.58 涨 3.08%，强于 20:08 的中概互联网 ETF（KWEB，+0.86%）及 20:24 的标普 ETF（SPY，+0.12%）。《无限大》定于明年 1 月 15 日上线，市场可能提前交易新品预期。反证是上线尚远、付费转化未知，NTES 前日成交仅约 61.6 万股，低于近五日均量 78.3 万股。盘前报价不同步，成交量未核实，假期流动性偏低，存在高开回落风险。开盘后技术条件尚未验证。",
+      "美东 9:45 后，NTES 的 5 分钟收盘价同时高于开盘首 15 分钟（9:30 至 9:45）区间高点和当日成交量加权均价（VWAP），该根成交量超过首三根均量，且 NTES 涨幅高于 KWEB、KWEB 强于 SPY。",
+      "若 5 分钟线收盘跌破前一交易日高点 108.75 美元，或连续两根收在开盘首 15 分钟低点下方，取消观察。"
     ]
   ],
   "sources": [
+    [
+      "美国财政部 · 2026 年国债收益率曲线",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    ],
     [
       "纽交所交易日历",
       "https://www.nyse.com/trade/hours-calendars"
     ],
     [
-      "美国财政部官方收益率曲线（CSV）",
-      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+      "纳斯达克交易日历",
+      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
     ],
     [
       "美国经济分析局发布日程",
       "https://www.bea.gov/news/schedule"
     ],
     [
+      "英为财情 · PCE 预期",
+      "https://ca.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5027415"
+    ],
+    [
       "英为财情 · 沪深300",
       "https://cn.investing.com/indices/csi300-historical-data"
     ],
     [
-      "第一财经 · A股收盘",
-      "https://finance.eastmoney.com/a/202612223961229011.html"
+      "澎湃新闻 · A股收盘",
+      "https://www.thepaper.cn/newsDetail_forward_34769161"
     ],
     [
-      "华盛资讯 · 港股收盘",
-      "https://www.hstong.com/news/detail/26122216114256967"
+      "智通财经 · 港股收盘",
+      "https://cn.investing.com/news/stock-market-news/article-3726017"
+    ],
+    [
+      "证券时报 · 港股通成交",
+      "https://www.stcn.com/article/detail/4393209.html"
     ],
     [
       "日经指数官网",
       "https://indexes.nikkei.co.jp/en/nkave/"
     ],
     [
-      "韩联社 · 韩股资金流向",
-      "https://en.yna.co.kr/view/AEN20261222006000320"
+      "株探 · 东证主板成交",
+      "https://s.kabutan.jp/news/n202612231003/"
     ],
     [
-      "InsiderFinance · 美股涨跌家数",
+      "韩联社 · 韩国资金流向",
+      "https://www.yna.co.kr/amp/view/AKR20261223132551008"
+    ],
+    [
+      "韩国中央日报 · 韩股广度",
+      "https://www.koreajoongangdaily.com/business/kospi-closes-higher-despite-us-chip-curbs/13037857"
+    ],
+    [
+      "InsiderFinance · 美股广度",
       "https://www.insiderfinance.io/market-breadth"
     ],
     [
-      "巴伦周刊 · 美债与美元",
-      "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A"
+      "Pluang 转述 CNBC · 美债",
+      "https://pluang.com/en/news-feed/imbal-hasil-obligasi-as-menanti-data-inflasi-pce"
     ],
     [
       "Cboe · VIX 前收",
       "https://www.cboe.com/tradable-products/vix/"
     ],
     [
-      "美联社 · 芯片出口法案",
-      "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3"
+      "路透社 · 芯片出口法案",
+      "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530"
     ],
     [
-      "路透社 · 原油供需",
-      "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288"
+      "路透社 · 油价回落",
+      "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
     ],
     [
-      "埃克森美孚 · 2027 年指引",
-      "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans"
+      "KB Home · SEC 业绩公告",
+      "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
     ],
     [
-      "Paychex 财报日程",
-      "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+      "crypto.news · 比特币现货 ETF",
+      "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     ],
     [
-      "KB Home 财报日程",
-      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
+      "智通财经 · 网易新游",
+      "https://cn.investing.com/news/stock-market-news/article-3725884"
     ],
     [
-      "CoinDesk · 比特币期权",
-      "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "《无限大》官网",
+      "https://www.anantagame.com/501/"
     ],
     [
-      "Yahoo Finance · XOM",
-      "https://query1.finance.yahoo.com/v8/finance/chart/XOM?interval=5m&range=1d&includePrePost=true"
+      "Stock Analysis · 网易成交记录",
+      "https://stockanalysis.com/stocks/ntes/history/"
     ],
     [
-      "Yahoo Finance · SPY",
-      "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=5m&range=1d&includePrePost=true"
-    ],
-    [
-      "Yahoo Finance · XLE",
-      "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=5m&range=1d&includePrePost=true"
-    ],
-    [
-      "Yahoo Finance · 纳指100期货",
+      "Yahoo Finance · NQ=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&range=1d"
     ],
     [
-      "Yahoo Finance · 标普500期货",
+      "Yahoo Finance · ES=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&range=1d"
     ],
     [
-      "Yahoo Finance · WTI 原油",
+      "Yahoo Finance · CL=F",
       "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&range=1d"
+    ],
+    [
+      "Yahoo Finance · DX-Y.NYB",
+      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&range=1d"
     ],
     [
       "Yahoo Finance · VIX",
       "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&range=1d"
     ],
     [
-      "Yahoo Finance · 美元指数",
-      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&range=1d"
-    ],
-    [
-      "Yahoo Finance · 比特币",
+      "Yahoo Finance · BTC-USD",
       "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=5m&range=1d"
     ],
     [
-      "Yahoo Finance · 英伟达",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=5m&range=1d&includePrePost=true"
+      "Yahoo Finance · NTES",
+      "https://query1.finance.yahoo.com/v8/finance/chart/NTES?interval=5m&range=1d&includePrePost=true"
     ],
     [
-      "Yahoo Finance · 阿斯麦",
-      "https://query1.finance.yahoo.com/v8/finance/chart/ASML?interval=5m&range=1d&includePrePost=true"
+      "Yahoo Finance · KWEB",
+      "https://query1.finance.yahoo.com/v8/finance/chart/KWEB?interval=5m&range=1d&includePrePost=true"
+    ],
+    [
+      "Yahoo Finance · SPY",
+      "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=5m&range=1d&includePrePost=true"
     ]
   ],
   "news": [
     [
-      "行业政策",
-      "美国国会通过 MATCH 芯片出口限制法案，欧盟和荷兰提出异议",
-      "据美联社报道，法案仍待总统签署。设备出口范围关系到 ASML 订单，实际影响取决于最终执行细则。",
-      "美联社",
-      "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3"
-    ],
-    [
-      "全球股市",
-      "纳指100期货跌 1.19%，标普500期货跌 0.35%",
-      "北京时间 20:10，科技股拖累更明显。20:20，英伟达、阿斯麦盘前分别跌约 5.25%、4.81%，若两股收复失地，纳指相对弱势可能收窄。",
-      "Yahoo Finance",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&range=1d"
-    ],
-    [
-      "全球股市",
-      "韩国综合指数跌 2.21%，外资净卖出约 1.13 万亿韩元",
-      "个人投资者净买入约 1 万亿韩元，买卖双方分歧明显。美光开盘后能否跑赢半导体 ETF（SOXX），可用来判断抛压是否扩散。",
-      "韩联社",
-      "https://en.yna.co.kr/view/AEN20261222006000320"
-    ],
-    [
-      "美债汇率",
-      "美债 10 年期收益率仍在 5% 以上，美元指数守在 106 上方",
-      "长期利率维持高位会压低远期利润的现值。若美元同步走强，海外收入占比较高的美股还面临汇兑压力。",
-      "巴伦周刊",
-      "https://www.barrons.com/livecoverage/stock-market-news-today-122226/card/treasury-yields-extend-climb-with-inflation-data-in-focus-gyoVzLU0Y6ZSK3SfuJ3A"
-    ],
-    [
-      "商品",
-      "霍尔木兹海峡航运受扰，沙特 10 月原油出口环比增 16.5%",
-      "供应中断风险推高油价，利好 XOM 的上游业务。但沙特出口已升至 2 月以来最高，可能限制油价涨幅。",
-      "路透社（英为财情转载）",
-      "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288"
-    ],
-    [
-      "公司财报",
-      "Paychex 安排于美东 12 月 22 日 9:30 召开财报电话会",
-      "关注 PAYX 客户留存和薪资处理量。若收入主要靠提价增长，对美国中小企业新增就业的指示作用有限。",
-      "Paychex 投资者关系",
-      "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
-    ],
-    [
-      "公司财报",
-      "KB Home 计划于美东 12 月 22 日盘后公布全年业绩",
-      "关注 KBH 新订单、取消率和按揭补贴。若靠补贴维持销量，毛利率可能承压，同行 DHI 也值得留意。",
-      "KB Home 投资者关系",
-      "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
-    ],
-    [
       "宏观经济",
-      "美国将于北京时间 12 月 23 日 21:30 同时发布 11 月个人收入与支出、三季度 GDP 第三次估算",
-      "关注支出报告中的核心 PCE。若通胀超预期且美债收益率上行，纳指估值承压。若通胀降温，科技股可能反弹。",
+      "北京时间 21:30 公布美国 11 月个人收入与支出、三季度 GDP 第三次估算",
+      "Argus 预计整体和核心 PCE 物价指数同比分别上涨 3.7% 和 3.4%，数据尚未公布。若核心读数偏高且短债收益率上行，纳指期货可能回吐盘前涨幅。",
       "美国经济分析局",
       "https://www.bea.gov/news/schedule"
     ],
     [
+      "美债汇率",
+      "美债 2 年期收益率报 4.845%，10 年期报 5.017%",
+      "北京时间 20:14，美元指数升至 106.32。美元走强会压低海外收入折算成美元后的金额。若通胀降温带动长债收益率回落，科技股估值压力可能减轻。",
+      "CNBC（Pluang 转述）",
+      "https://pluang.com/en/news-feed/imbal-hasil-obligasi-as-menanti-data-inflasi-pce"
+    ],
+    [
+      "全球股市",
+      "恒指涨 1.63%，港股通南向净卖出 19.23 亿港元",
+      "南向买入 459.47 亿、卖出 478.70 亿港元。恒生科技涨 1.32%，但南向资金未同步净买入，需观察 KWEB 能否延续反弹。",
+      "证券时报",
+      "https://www.stcn.com/article/detail/4393209.html"
+    ],
+    [
+      "行业政策",
+      "特朗普未明确是否签署美国先进 AI 芯片出口管制法案",
+      "路透社报道，法案已获国会通过。若限制落地，英伟达对华销售空间可能收窄，签署和执行范围仍有变数。",
+      "路透社（英为财情转载）",
+      "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530"
+    ],
+    [
+      "公司财报",
+      "KB Home 第四财季净订单降 24%，住房毛利率降至 14.1%",
+      "公司美东 22 日公布净订单 1827 套，上年同期住房毛利率为 17%。定价压力和土地成本削弱盈利，若按揭利率居高不下，KBH 订单修复难度增加。",
+      "KB Home（美国证交会公告）",
+      "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+    ],
+    [
+      "公司动态",
+      "网易港股涨 5.14%，新游《无限大》计划于 2027 年 1 月 15 日上线",
+      "新游有望扩大玩家规模，但以外观销售为主的付费方式能否带动收入仍待验证，不能将上线预期视为已实现业绩。",
+      "智通财经（英为财情转载）",
+      "https://cn.investing.com/news/stock-market-news/article-3725884"
+    ],
+    [
+      "商品",
+      "美国称暂无对伊朗采取新军事行动的即时计划，WTI 回落",
+      "地缘风险溢价下降叠加美元走强，可能压制 XOM 等上游油企。若霍尔木兹海峡运输再受扰，油价跌势可能逆转。",
+      "路透社（英为财情转载）",
+      "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+    ],
+    [
       "加密资产",
-      "比特币亚盘在 4.55 万美元附近，约 99 亿美元期权将在圣诞节到期",
-      "北京时间 20:20 比特币约 45,374 美元。美股 25 日休市，假期币价波动可能导致 COIN、MSTR 下次开市时跳空，期权到期规模本身不能判断涨跌。",
-      "CoinDesk",
-      "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+      "比特币重回 4.7 万美元上方，美国现货比特币 ETF 前日净流出 7738 万美元",
+      "北京时间 20:24 比特币约 47332 美元。币价反弹缺少 ETF 净申购支持，若短仓回补消退，COIN、MSTR 可能出现较大波动。",
+      "crypto.news",
+      "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     ]
   ]
 }
