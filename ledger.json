@@ -256,7 +256,13 @@
         "at": 1798059600,
         "final": true
       }
+    },
+    {
+      "date": "2026-12-24",
+      "published": 1798116856,
+      "symbols": [],
+      "trades": []
     }
   ],
-  "checked": 1798069726
+  "checked": 1798116869
 }
