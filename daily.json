@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "title": "周末休市，周一看芯片股能否跟上反弹",
-  "note": "截至北京时间 12 月 26 日 20:44，周六休市，六项当日涨跌幅均留空。美股下次常规开盘为 12 月 28 日 22:30。节前美股多数上涨，但费城半导体指数全周跌 4.4%，复市前保持观望。美东 24 日提前收盘，标普 500 涨 0.71%，纳指综指涨 0.63%，纽交所上涨与下跌家数比为 3.97 比 1，纳斯达克 3144 家涨、1446 家跌。成交 104.2 亿股，约为近 20 日均量的 56%，受交易时段缩短影响。同期纳指 100、标普 500 期货日线分别涨 0.46%、0.71%。亚洲各市场最近收盘不同步。24 日恒指涨 0.46%，韩国 KOSPI 涨 0.44%，韩国机构净买入约 1.78 万亿韩元，外资净卖出 3065 亿韩元。25 日沪深 300 跌 0.68%，沪深京 734 家涨、4786 家跌，沪深成交额增至 12265 亿元。日经 225 跌 0.61%，东证主板 705 家涨、773 家跌。涨跌家数反映情绪，不能据此判断资金净流向。未核实美国全市场机构净买卖。未来 1 至 5 个交易日关注美国芯片出口法案及北京时间 31 日凌晨 3 点公布的美联储会议纪要。若费半跑赢标普且纳斯达克上涨家数过半，反弹才更有说服力。若美债收益率上行且芯片股继续落后，维持观望。",
+  "date": "2026-12-27",
+  "title": "周日休市，周一看美债拍卖与芯片股表现",
+  "note": "截至北京时间12月27日20:10，美股和中、港、日、韩股市周日休市，六项当日涨跌幅留空。美股股指期货预计28日07:00恢复交易，美股常规时段22:30开盘。节前风险偏好回升，最强反证是费半全周跌4.4%，同期标普500涨1.78%。美东24日提前收盘，标普500涨0.71%，纳指综指涨0.63%。2027年3月纳指100、标普500期货分别涨0.46%、0.71%。纳斯达克3144家涨、1446家跌，美股成交104.2亿股，约为近20日均量的56%，半日市限制了成交量的可比性。亚洲最近收盘不同步。24日恒指涨0.46%，韩国KOSPI涨0.44%，韩国机构净买入约1.78万亿韩元，外资净卖出3065亿韩元。25日沪深300跌0.68%，沪深京734家涨、4786家跌，沪深成交额较上日增加282亿元至12265亿元。日经225跌0.61%，东证主板705家涨、773家跌。涨跌家数只反映市场广度，美股全市场机构净买卖未核实。中美同意延长经贸安排，但芯片出口仍有收紧风险。未来1至5个交易日，若纳斯达克上涨家数持续多于下跌家数且费半跑赢标普，反弹的支撑将增强。若美债拍卖疲弱、长债收益率上行且芯片股继续落后，维持观望。",
   "markets": [
     [
       "沪深 300",
@@ -28,7 +28,7 @@
       null
     ]
   ],
-  "macro": "美东 12 月 24 日较 23 日，美国财政部收益率曲线显示，2 年期 4.85%（降 1 个基点），10 年期 5.04%（升 1 个基点），两者利差由 17 扩至 19 个基点。VIX 收于 14.82，降 0.86 点。WTI 2 月合约收于每桶 80.93 美元，跌 0.44%。25 日圣诞休市，26 日为周六，以上均为节前数据。",
+  "macro": "周日无新报价。美东12月24日较23日，美国财政部2年期国债收益率4.85%（降1个基点），10年期5.04%（升1个基点），期限利差扩大至19个基点。VIX收14.82，跌0.86点。WTI 2月合约收于80.93美元/桶，跌0.44%。北京时间28日07:50关注日本央行会议意见摘要，31日03:00关注美联储12月会议纪要。",
   "stocks": [],
   "sources": [
     [
@@ -40,12 +40,12 @@
       "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
     ],
     [
-      "CME 圣诞节结算公告",
-      "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf"
+      "CME · 股指期货交易时间",
+      "https://www.cmegroup.com/markets/equities/sp-500-and-nasdaq-100-futures.html"
     ],
     [
-      "金融界 · 沪深 300",
-      "https://summary.jrj.com.cn/stock/sh/000300"
+      "英为财情 · 沪深300历史行情",
+      "https://cn.investing.com/indices/csi300-historical-data"
     ],
     [
       "澎湃新闻 · A 股广度与成交",
@@ -72,12 +72,12 @@
       "https://fx.minkabu.jp/news/388096"
     ],
     [
-      "Yahoo Finance · 标普 500 期货日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&range=1mo&includePrePost=false"
+      "Yahoo Finance · 2027年3月标普500期货",
+      "https://finance.yahoo.com/quote/ESH27.CME/history/"
     ],
     [
-      "Yahoo Finance · 纳指 100 期货日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&range=1mo&includePrePost=false"
+      "Yahoo Finance · 2027年3月纳指100期货",
+      "https://finance.yahoo.com/quote/NQH27.CME/history/"
     ],
     [
       "中新经纬 · 港股半日收盘",
@@ -88,94 +88,95 @@
       "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes"
     ],
     [
-      "新华财经 · 12 月 26 日早报",
-      "https://www.cnfin.com/hs-lb/detail/20261226/4514190_1.html"
-    ],
-    [
-      "联合早报 · 对华芯片出口法案进展",
-      "https://www.zaobao.com.sg/news/china/story20261226-10205835"
-    ],
-    [
-      "工信部 · 全国工业和信息化工作会议",
-      "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
-    ],
-    [
-      "东方嘉盛 · 股票交易异常波动公告",
-      "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747633.PDF"
-    ],
-    [
-      "新浪财经 · 美股美债复市及节日汇市",
-      "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml"
-    ],
-    [
-      "国际金融报 · 12 月 26 日国际金融要情",
-      "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmptw0449995.shtml"
-    ],
-    [
-      "FinanceFeeds · 比特币周六行情",
-      "https://financefeeds.com/zh/bitcoin-price-48900-christmas-climb-fades-2/"
-    ],
-    [
       "美联储 · 12 月日历",
       "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    ],
+    [
+      "财联社 · 美股周度表现与美债拍卖日程",
+      "https://www.cls.cn/detail/2573558"
+    ],
+    [
+      "国家统计局 · 1至11月工业企业利润",
+      "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+    ],
+    [
+      "日本央行 · 公布日程",
+      "https://www.boj.or.jp/en/about/calendar/index.htm"
+    ],
+    [
+      "美国之音 · 芯片出口法案条款",
+      "https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html"
+    ],
+    [
+      "新华社 · 霍尔木兹海峡油轮消息",
+      "https://www.cnfin.com/dz-lb/detail/20261227/4514285_1.html"
+    ],
+    [
+      "英为财情 · 周日比特币行情与美国现货ETF资金",
+      "https://cn.investing.com/news/cryptocurrency-news/article-3728635"
+    ],
+    [
+      "证券时报 · 平高电气中标及前三季度业绩",
+      "https://www.stcn.com/article/detail/4397420.html"
+    ],
+    [
+      "平高电气 · 中标公告（27日晚披露，落款28日）",
+      "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF#page=1"
+    ],
+    [
+      "新华财经 · 12月21日至27日周报",
+      "https://www.cnfin.com/yw-lb/detail/20261227/4514345_1.html"
     ]
   ],
   "news": [
     [
-      "行业政策",
-      "美方拟收紧对华 AI 芯片出口，中国商务部称将反制",
-      "若最终规定限制更多产品，NVDA、AMD 在华订单可能延后。签署和执行范围仍待确认。",
-      "联合早报",
-      "https://www.zaobao.com.sg/news/china/story20261226-10205835"
-    ],
-    [
       "全球股市",
-      "美股与美债周一复市，标普 500 节前收涨 0.71%",
-      "节前美股上涨，但交易时段缩短。周一若成交恢复后上涨家数仍占多数，反弹的持续性将更有支撑。",
-      "新浪财经·环球市场播报",
-      "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml"
-    ],
-    [
-      "宏观经济",
-      "全国财政工作会议提出 2027 年扩大支出规模",
-      "财政支出若带动居民消费，可能改善 BABA、JD 的订单预期。具体增量和投向仍待明确。",
-      "新华财经",
-      "https://www.cnfin.com/hs-lb/detail/20261226/4514190_1.html"
-    ],
-    [
-      "行业政策",
-      "工信部将推动人工智能终端消费应用列入 2027 年工作任务",
-      "若手机厂商增加端侧 AI 芯片采购，高通可能受益。国产芯片替代和终端销量会影响实际收入。",
-      "工业和信息化部",
-      "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
-    ],
-    [
-      "公司财报",
-      "东方嘉盛公告披露前三季度扣非净利润同比下降 77.93%",
-      "光刻机零备件仓储、物流等业务收入占比不超过 1%。光刻机需求增长对东方嘉盛整体利润的直接带动可能有限。",
-      "东方嘉盛",
-      "https://static.cninfo.com.cn/finalpage/2026-12-26/1225747633.PDF"
+      "节前一周标普500涨1.78%，费城半导体指数跌4.4%",
+      "芯片股落后大盘6.18个百分点。若复市后费半仍落后于标普，科技股反弹可能只集中在少数权重股。",
+      "财联社",
+      "https://www.cls.cn/detail/2573558"
     ],
     [
       "美债汇率",
-      "圣诞假期美元兑日元在 161.92 附近交投，美债休市",
-      "节日交易清淡。若复市后美国短债收益率回落、日元走强，丰田等出口商的海外利润折算可能承压。",
-      "新浪财经·环球市场播报",
-      "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfksqh0681560.shtml"
+      "美东28日至29日将拍卖合计1830亿美元的2年、5年和7年期美债",
+      "若认购偏弱推高收益率，美元可能获得支撑，纳指100估值承压。日元还受28日日本央行会议意见摘要影响。",
+      "财联社",
+      "https://www.cls.cn/detail/2573558"
+    ],
+    [
+      "宏观经济",
+      "中国前11个月规上工业企业利润同比增14.8%，汽车制造业利润降28.5%",
+      "电子设备制造业利润同比翻倍，行业分化明显。评估蔚来、小鹏的盈利前景仍需核对各自的整车毛利率。",
+      "国家统计局",
+      "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+    ],
+    [
+      "行业政策",
+      "美国国会通过的芯片出口法案拟对H200级别许可增加至少15天的国会通知期",
+      "若条款生效，英伟达对华交货时间可能延后。部分产品仍有获批空间，最终影响取决于签署和执行范围。",
+      "美国之音",
+      "https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html"
     ],
     [
       "商品",
-      "节前 WTI 跌 0.44%，布伦特涨 0.17% 至每桶 90.80 美元",
-      "两种原油走势分化，仅凭 WTI 下跌判断全球燃油成本下降并不稳妥。评估达美航空成本还需看航油价格。",
-      "国际金融报",
-      "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmptw0449995.shtml"
+      "新华社27日报道，伊朗方面称多艘油轮在霍尔木兹海峡触雷起火",
+      "若运输受阻推高油价，埃克森美孚的上游业务可能受益，航空股面临燃油成本压力。实际供应损失尚未核实。",
+      "新华社",
+      "https://www.cnfin.com/dz-lb/detail/20261227/4514285_1.html"
+    ],
+    [
+      "公司财报",
+      "平高电气等中标约9.84亿元，平高电气前三季度营收同比降3.36%",
+      "公司、子公司及合营企业合计中标额相当于公司去年营收的7.86%。正式合同尚未签署，交付进度决定收入何时确认。",
+      "证券时报",
+      "https://www.stcn.com/article/detail/4397420.html"
     ],
     [
       "加密资产",
-      "北京时间 26 日 14:55，Coinbase 比特币报 48900 美元，较前一日 UTC 收盘跌约 2%",
-      "若周末跌幅延续，IBIT 周一可能低开。该报价仅反映当时现货交易，无法推断基金申赎。",
-      "FinanceFeeds",
-      "https://financefeeds.com/zh/bitcoin-price-48900-christmas-climb-fades-2/"
+      "27日亚洲时段比特币约4.92万美元，美国现货比特币ETF节前一周净流入760万美元",
+      "24日单日净流入2.817亿美元，但全周累计流入较小。若周末币价走弱，IBIT复市可能低开，周末币价无法直接反映基金申赎。",
+      "英为财情",
+      "https://cn.investing.com/news/cryptocurrency-news/article-3728635"
     ]
   ]
 }
