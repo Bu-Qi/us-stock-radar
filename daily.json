@@ -1,182 +1,208 @@
 {
-  "date": "2026-12-27",
-  "title": "周日休市，周一看美债拍卖与芯片股表现",
-  "note": "截至北京时间12月27日20:10，美股和中、港、日、韩股市周日休市，六项当日涨跌幅留空。美股股指期货预计28日07:00恢复交易，美股常规时段22:30开盘。节前风险偏好回升，最强反证是费半全周跌4.4%，同期标普500涨1.78%。美东24日提前收盘，标普500涨0.71%，纳指综指涨0.63%。2027年3月纳指100、标普500期货分别涨0.46%、0.71%。纳斯达克3144家涨、1446家跌，美股成交104.2亿股，约为近20日均量的56%，半日市限制了成交量的可比性。亚洲最近收盘不同步。24日恒指涨0.46%，韩国KOSPI涨0.44%，韩国机构净买入约1.78万亿韩元，外资净卖出3065亿韩元。25日沪深300跌0.68%，沪深京734家涨、4786家跌，沪深成交额较上日增加282亿元至12265亿元。日经225跌0.61%，东证主板705家涨、773家跌。涨跌家数只反映市场广度，美股全市场机构净买卖未核实。中美同意延长经贸安排，但芯片出口仍有收紧风险。未来1至5个交易日，若纳斯达克上涨家数持续多于下跌家数且费半跑赢标普，反弹的支撑将增强。若美债拍卖疲弱、长债收益率上行且芯片股继续落后，维持观望。",
+  "date": "2026-12-28",
+  "title": "芯片出口限制压低纳指期货，韩国外资逆势买入",
+  "note": "北京时间12月28日20:50，亚洲四地均已收盘，美股圣诞假期后首个常规交易日将于22:30开盘。20:39延迟报价显示，纳指100期货跌1.11%，标普500期货跌0.65%，均较前一交易日收盘。芯片出口限制和美国对古巴军事行动压低风险偏好。沪深300跌0.07%，沪深京2029家涨、3353家跌，沪深成交11346亿元，较上日少919亿元。恒指跌1.38%，恒生科技跌3.48%，南向净卖出4.03亿港元。最强反证来自日韩。日经跌0.49%，但东证指数涨0.14%，主板931家涨、552家跌。韩国KOSPI跌2.05%，244家涨、620家跌，外资和机构分别净买入5503亿、约1.70万亿韩元，个人净卖出约2.17万亿韩元。两家韩媒统计略有差异，取约数。美东24日提前收盘，纳斯达克3144家涨、1446家跌，美股成交104.2亿股，约为20日均量的56%。半日市影响可比性，涨跌家数仅反映广度，今日美股机构净买卖未核实。未来1至5个交易日暂观望。稀土股盘前走强，但中国是否限制稀土出口尚未确认，个股放量突破条件也未验证。若费半跑赢标普且纳斯达克上涨家数持续占优，再评估科技股反弹。",
   "markets": [
     [
       "沪深 300",
-      null
+      -0.07
     ],
     [
       "恒生指数",
-      null
+      -1.38
     ],
     [
       "日经 225",
-      null
+      -0.49
     ],
     [
       "韩国 KOSPI",
-      null
+      -2.05
     ],
     [
       "纳指期货",
-      null
+      -1.11
     ],
     [
       "标普期货",
-      null
+      -0.65
     ]
   ],
-  "macro": "周日无新报价。美东12月24日较23日，美国财政部2年期国债收益率4.85%（降1个基点），10年期5.04%（升1个基点），期限利差扩大至19个基点。VIX收14.82，跌0.86点。WTI 2月合约收于80.93美元/桶，跌0.44%。北京时间28日07:50关注日本央行会议意见摘要，31日03:00关注美联储12月会议纪要。",
+  "macro": "美国财政部最新日值为美东12月24日。较23日，2年期4.85%（降1个基点），10年期5.04%（升1个基点）。28日美东早盘媒体报价分别为4.8449%和5.0175%，按市场前值均降约1个基点，与财政部日值基准不同。北京时间20:34，VIX报17.29，较24日收盘14.82升2.47点。20:39美元指数106.438（+0.36%），WTI期货80.90美元/桶（-0.04%）。20:49比特币约48264美元。行情有延迟。21:30关注美国11月贸易和库存初值，今日Kiplinger日历未列重大美股财报。",
   "stocks": [],
   "sources": [
     [
-      "纽交所交易日历",
+      "纳斯达克 · 圣诞假期及复市公告",
+      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+    ],
+    [
+      "纽交所 · 常规交易时间",
       "https://www.nyse.com/trade/hours-calendars"
     ],
     [
-      "纳斯达克交易日历",
-      "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      "英为财情 · 沪深300收盘",
+      "https://hk.investing.com/indices/csi300-historical-data"
     ],
     [
-      "CME · 股指期货交易时间",
-      "https://www.cmegroup.com/markets/equities/sp-500-and-nasdaq-100-futures.html"
+      "澎湃新闻 · A股广度和成交",
+      "https://m.thepaper.cn/newsDetail_forward_34802184"
     ],
     [
-      "英为财情 · 沪深300历史行情",
-      "https://cn.investing.com/indices/csi300-historical-data"
+      "智通财经 · 港股收盘",
+      "https://cn.investing.com/news/stock-market-news/article-3729267"
     ],
     [
-      "澎湃新闻 · A 股广度与成交",
-      "https://m.thepaper.cn/newsDetail_forward_34785550"
+      "21财经 · 港股通南向净买卖",
+      "https://finance.eastmoney.com/a/202612283965713198.html"
     ],
     [
-      "株探 · 日经与东证广度",
-      "https://s.kabutan.jp/news/n202612250897/"
+      "株探 · 日经与东证主板广度",
+      "https://s.kabutan.jp/news/n202612281009/"
     ],
     [
-      "路透社 · 美股半日收盘与广度",
-      "https://www.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+      "韩国资本市场新闻 · KOSPI广度和净买卖",
+      "https://www.jabon.co.kr/news/articleView.html?idxno=10651"
     ],
     [
-      "美国财政部 · 每日国债收益率曲线",
+      "江原道民日报 · 韩国投资者净买卖复核",
+      "https://www.kado.net/news/curationView.html?idxno=2094141"
+    ],
+    [
+      "路透社 · 12月24日美股成交和广度",
+      "https://sa.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+    ],
+    [
+      "路透社 · 芯片出口政策与美股盘前",
+      "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
+    ],
+    [
+      "印度斯坦时报 · 28日美债早盘",
+      "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-slip-as-10-year-yield-stays-above-5-fed-meeting-minutes-in-focus-101798455654386-amp.html"
+    ],
+    [
+      "美国人口普查局 · 经济指标发布日历",
+      "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    ],
+    [
+      "日本央行 · 12月会议意见摘要",
+      "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1"
+    ],
+    [
+      "大全新能源 · 子公司终审公告",
+      "https://www.prnewswire.com/news-releases/daqo-new-energys-subsidiary-xinjiang-daqo-provides-update-on-final-judgement-of-its-litigation-event-302975234.html"
+    ],
+    [
+      "三阳商会 · 2027年2月财年前三季度财报",
+      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261228/20261228504330.pdf#page=1"
+    ],
+    [
+      "Kiplinger · 美股财报日历",
+      "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
+    ],
+    [
+      "路透社 · 原油与中东运输风险",
+      "https://au.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-4853853"
+    ],
+    [
+      "华尔街日报 · 比特币与加密股盘前",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL"
+    ],
+    [
+      "美国财政部 · 2026年每日国债收益率",
       "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     ],
     [
-      "芝加哥期权交易所 · VIX 日线",
+      "Cboe · VIX历史收盘",
       "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
     ],
     [
-      "Minkabu · WTI 收盘",
-      "https://fx.minkabu.jp/news/388096"
+      "Yahoo Finance · 纳斯达克100期货",
+      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798502400"
     ],
     [
-      "Yahoo Finance · 2027年3月标普500期货",
-      "https://finance.yahoo.com/quote/ESH27.CME/history/"
+      "Yahoo Finance · 标普500期货",
+      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798502400"
     ],
     [
-      "Yahoo Finance · 2027年3月纳指100期货",
-      "https://finance.yahoo.com/quote/NQH27.CME/history/"
+      "Yahoo Finance · VIX",
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&period1=1794268800&period2=1798502400"
     ],
     [
-      "中新经纬 · 港股半日收盘",
-      "https://finance.eastmoney.com/a/202612243963237672.html"
+      "Yahoo Finance · WTI期货",
+      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&period1=1794268800&period2=1798502400"
     ],
     [
-      "首尔经济日报 · KOSPI 与投资者净买卖",
-      "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes"
+      "Yahoo Finance · 美元指数",
+      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&period1=1794268800&period2=1798502400"
     ],
     [
-      "美联储 · 12 月日历",
-      "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    ],
-    [
-      "财联社 · 美股周度表现与美债拍卖日程",
-      "https://www.cls.cn/detail/2573558"
-    ],
-    [
-      "国家统计局 · 1至11月工业企业利润",
-      "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
-    ],
-    [
-      "日本央行 · 公布日程",
-      "https://www.boj.or.jp/en/about/calendar/index.htm"
-    ],
-    [
-      "美国之音 · 芯片出口法案条款",
-      "https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html"
-    ],
-    [
-      "新华社 · 霍尔木兹海峡油轮消息",
-      "https://www.cnfin.com/dz-lb/detail/20261227/4514285_1.html"
-    ],
-    [
-      "英为财情 · 周日比特币行情与美国现货ETF资金",
-      "https://cn.investing.com/news/cryptocurrency-news/article-3728635"
-    ],
-    [
-      "证券时报 · 平高电气中标及前三季度业绩",
-      "https://www.stcn.com/article/detail/4397420.html"
-    ],
-    [
-      "平高电气 · 中标公告（27日晚披露，落款28日）",
-      "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747867.PDF#page=1"
-    ],
-    [
-      "新华财经 · 12月21日至27日周报",
-      "https://www.cnfin.com/yw-lb/detail/20261227/4514345_1.html"
+      "Yahoo Finance · 比特币美元报价",
+      "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1794268800&period2=1798502400"
     ]
   ],
   "news": [
     [
-      "全球股市",
-      "节前一周标普500涨1.78%，费城半导体指数跌4.4%",
-      "芯片股落后大盘6.18个百分点。若复市后费半仍落后于标普，科技股反弹可能只集中在少数权重股。",
-      "财联社",
-      "https://www.cls.cn/detail/2573558"
+      "行业政策",
+      "特朗普称将让对华先进芯片出口限制法案在未签署的情况下成为法律",
+      "路透社20:02报道，英伟达和英特尔盘前均跌2.7%，美光跌3.3%。许可收紧可能推迟交付，实际收入影响取决于执行细则。",
+      "路透社",
+      "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
     ],
     [
-      "美债汇率",
-      "美东28日至29日将拍卖合计1830亿美元的2年、5年和7年期美债",
-      "若认购偏弱推高收益率，美元可能获得支撑，纳指100估值承压。日元还受28日日本央行会议意见摘要影响。",
-      "财联社",
-      "https://www.cls.cn/detail/2573558"
+      "全球股市",
+      "港股通南向净卖出4.03亿港元，阿里巴巴与腾讯买卖方向相反",
+      "南向净卖出阿里巴巴5.85亿港元，同时净买入腾讯2.87亿港元。科技股内部买卖分化，阿里巴巴美股开盘可能承压。",
+      "21财经",
+      "https://finance.eastmoney.com/a/202612283965713198.html"
     ],
     [
       "宏观经济",
-      "中国前11个月规上工业企业利润同比增14.8%，汽车制造业利润降28.5%",
-      "电子设备制造业利润同比翻倍，行业分化明显。评估蔚来、小鹏的盈利前景仍需核对各自的整车毛利率。",
-      "国家统计局",
-      "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+      "美国定于北京时间21:30发布11月商品贸易及零售、批发库存初值",
+      "若库存增加伴随需求转弱，零售商清库存的压力可能上升。结合后续销售数据再判断沃尔玛等公司的利润率风险。",
+      "美国人口普查局",
+      "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
     ],
     [
-      "行业政策",
-      "美国国会通过的芯片出口法案拟对H200级别许可增加至少15天的国会通知期",
-      "若条款生效，英伟达对华交货时间可能延后。部分产品仍有获批空间，最终影响取决于签署和执行范围。",
-      "美国之音",
-      "https://www.voachinese.com/a/year-ender-beyond-chip-export-controls-how-congress-seeks-to-reshape-us-china-si-competition-20261225/8240074.html"
+      "美债汇率",
+      "美国早盘10年期国债收益率回落，仍高于5%",
+      "长债收益率微降有助于缓解成长股估值压力。若收益率再度走高，纳指100可能同时承受利率和芯片政策压力。",
+      "印度斯坦时报",
+      "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-slip-as-10-year-yield-stays-above-5-fed-meeting-minutes-in-focus-101798455654386-amp.html"
     ],
     [
-      "商品",
-      "新华社27日报道，伊朗方面称多艘油轮在霍尔木兹海峡触雷起火",
-      "若运输受阻推高油价，埃克森美孚的上游业务可能受益，航空股面临燃油成本压力。实际供应损失尚未核实。",
-      "新华社",
-      "https://www.cnfin.com/dz-lb/detail/20261227/4514285_1.html"
+      "央行政策",
+      "日本央行公布12月会议意见，有委员支持等待消费改善，也有意见支持继续加息",
+      "若加息预期推动日元升值，丰田等出口商的海外盈利折算可能承压。意见摘要尚未确定下次加息时间。",
+      "日本央行",
+      "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1"
+    ],
+    [
+      "公司公告",
+      "大全新能源披露新疆大全终审需赔偿损失及律师费共2570万元人民币",
+      "终审金额低于上诉索赔额，降低了DQ的诉讼不确定性。评估当期盈利影响仍需核对已计提金额。",
+      "大全新能源（美通社）",
+      "https://www.prnewswire.com/news-releases/daqo-new-energys-subsidiary-xinjiang-daqo-provides-update-on-final-judgement-of-its-litigation-event-302975234.html"
     ],
     [
       "公司财报",
-      "平高电气等中标约9.84亿元，平高电气前三季度营收同比降3.36%",
-      "公司、子公司及合营企业合计中标额相当于公司去年营收的7.86%。正式合同尚未签署，交付进度决定收入何时确认。",
-      "证券时报",
-      "https://www.stcn.com/article/detail/4397420.html"
+      "日本三阳商会3月至11月销售额同比降2.7%，营业利润降68.2%",
+      "毛利率恢复至上年同期附近，费用下降仍未抵消销售下滑。三阳商会（东京8011）利润修复取决于冬装销售和折扣力度。",
+      "三阳商会",
+      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261228/20261228504330.pdf#page=1"
+    ],
+    [
+      "商品",
+      "美方称打击古巴军事目标后油价冲高回落，市场仍关注霍尔木兹航运风险",
+      "古巴为石油净进口国，运输中断风险更多来自中东。若海峡通行受阻，航空公司燃油成本可能上升。",
+      "路透社",
+      "https://au.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-4853853"
     ],
     [
       "加密资产",
-      "27日亚洲时段比特币约4.92万美元，美国现货比特币ETF节前一周净流入760万美元",
-      "24日单日净流入2.817亿美元，但全周累计流入较小。若周末币价走弱，IBIT复市可能低开，周末币价无法直接反映基金申赎。",
-      "英为财情",
-      "https://cn.investing.com/news/cryptocurrency-news/article-3728635"
+      "比特币一度跌破4.8万美元，Strategy和Coinbase盘前一度均跌超4%",
+      "比特币已回到4.8万美元上方。若再度跌破，MSTR持币价值将承压，COIN还需观察交易量能否抵消币价下行影响。",
+      "华尔街日报",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL"
     ]
   ]
 }
