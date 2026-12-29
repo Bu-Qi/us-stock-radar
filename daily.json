@@ -1,42 +1,56 @@
 {
-  "date": "2026-12-28",
-  "title": "芯片出口限制压低纳指期货，韩国外资逆势买入",
-  "note": "北京时间12月28日20:50，亚洲四地均已收盘，美股圣诞假期后首个常规交易日将于22:30开盘。20:39延迟报价显示，纳指100期货跌1.11%，标普500期货跌0.65%，均较前一交易日收盘。芯片出口限制和美国对古巴军事行动压低风险偏好。沪深300跌0.07%，沪深京2029家涨、3353家跌，沪深成交11346亿元，较上日少919亿元。恒指跌1.38%，恒生科技跌3.48%，南向净卖出4.03亿港元。最强反证来自日韩。日经跌0.49%，但东证指数涨0.14%，主板931家涨、552家跌。韩国KOSPI跌2.05%，244家涨、620家跌，外资和机构分别净买入5503亿、约1.70万亿韩元，个人净卖出约2.17万亿韩元。两家韩媒统计略有差异，取约数。美东24日提前收盘，纳斯达克3144家涨、1446家跌，美股成交104.2亿股，约为20日均量的56%。半日市影响可比性，涨跌家数仅反映广度，今日美股机构净买卖未核实。未来1至5个交易日暂观望。稀土股盘前走强，但中国是否限制稀土出口尚未确认，个股放量突破条件也未验证。若费半跑赢标普且纳斯达克上涨家数持续占优，再评估科技股反弹。",
+  "date": "2026-12-29",
+  "title": "亚洲反弹，美债收益率上行压低美股期货",
+  "note": "截至北京时间12月29日20:22，美股今日正常交易，22:30开盘。亚洲四地收涨，但资金流向不一致，美股盘前风险偏好偏谨慎。沪深300涨0.31%，沪深京3471家涨、1952家跌，沪深成交11646亿元，较上日增加300亿元。恒指涨0.50%，恒生科技涨0.48%，南向净卖出24.21亿港元。日经涨1.35%，东证主板约七成股票上涨。韩国KOSPI涨1.93%，个人净买入5248亿韩元，外资、机构分别净卖出4195亿和918亿韩元。美东28日标普跌0.16%，纳斯达克1788家涨、3034家跌，美股成交147.6亿股，约为20日均量的79%。涨跌家数反映广度，美股盘前机构净买卖未核实。对华芯片出口限制预期和美债收益率上行压制科技股，反证是日韩芯片股反弹，SK海力士涨2.03%。北京时间20:11延迟报价，纳指100期货28080、标普500期货7470，涨跌均按各自前收计算。未来1至5个交易日仅观察有指数调仓催化的IONQ，若开盘后量子股普遍回落，反弹持续性存疑。",
   "markets": [
     [
       "沪深 300",
-      -0.07
+      0.31
     ],
     [
       "恒生指数",
-      -1.38
+      0.5
     ],
     [
       "日经 225",
-      -0.49
+      1.35
     ],
     [
       "韩国 KOSPI",
-      -2.05
+      1.93
     ],
     [
       "纳指期货",
-      -1.11
+      -0.37
     ],
     [
       "标普期货",
-      -0.65
+      -0.14
     ]
   ],
-  "macro": "美国财政部最新日值为美东12月24日。较23日，2年期4.85%（降1个基点），10年期5.04%（升1个基点）。28日美东早盘媒体报价分别为4.8449%和5.0175%，按市场前值均降约1个基点，与财政部日值基准不同。北京时间20:34，VIX报17.29，较24日收盘14.82升2.47点。20:39美元指数106.438（+0.36%），WTI期货80.90美元/桶（-0.04%）。20:49比特币约48264美元。行情有延迟。21:30关注美国11月贸易和库存初值，今日Kiplinger日历未列重大美股财报。",
-  "stocks": [],
+  "macro": "美国财政部美东12月28日日值，2年期4.85%、10年期5.04%，较24日均为0个基点。巴伦周刊北京时间29日19:24报道，2年期报4.889%（较市场前收升逾3个基点），10年期一度触及5.10%（升约7个基点），盘中高点与财政部日值口径不同。20:06 VIX报15.98，较前收升0.55点。20:11美元指数106.369（-0.03%），WTI期货80.05美元/桶（+0.20%），均为延迟报价。20:21比特币约48282美元。今晚22:00关注美国10月房价，31日03:00美联储公布会议纪要。Kiplinger未列今日重大美股财报。",
+  "stocks": [
+    [
+      "IONQ",
+      "离子量子（IonQ）",
+      [
+        62,
+        64,
+        91,
+        29
+      ],
+      "标普中盘400将纳入IONQ，跟踪该指数的基金可能在生效前买入。北京时间20:20至20:22盘前，IONQ约31.20美元（+5.51%），强于QBTS（+1.81%）和RGTI（+1.76%）。反证是截至28日近五个交易日跌19.47%，同期标普涨1.61%。上日成交2191万股，仅约为此前20日均量的70%。指数调整不改善盈利，利率上行、抢跑资金兑现和跳空回落均是风险。技术条件未验证。四项评分为主观判断，不代表胜率。",
+      "美东9:45首根15分钟K线收在前一交易日高点30.58美元上方，随后一根5分钟K线收盘突破首15分钟高点，成交量高于前一根5分钟线且日内涨幅超过标普，才确认。",
+      "若首15分钟收盘不高于30.58美元则放弃当日观察。触发后若15分钟收盘跌回30.58美元下方，或指数纳入计划取消，逻辑失效。"
+    ]
+  ],
   "sources": [
     [
-      "纳斯达克 · 圣诞假期及复市公告",
-      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+      "纳斯达克 · 年末休市公告",
+      "https://nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
     ],
     [
-      "纽交所 · 常规交易时间",
+      "纽交所 · 正常交易时段",
       "https://www.nyse.com/trade/hours-calendars"
     ],
     [
@@ -44,68 +58,68 @@
       "https://hk.investing.com/indices/csi300-historical-data"
     ],
     [
-      "澎湃新闻 · A股广度和成交",
-      "https://m.thepaper.cn/newsDetail_forward_34802184"
+      "澎湃新闻 · A股成交与涨跌家数",
+      "https://www.thepaper.cn/newsDetail_forward_34808620"
     ],
     [
-      "智通财经 · 港股收盘",
-      "https://cn.investing.com/news/stock-market-news/article-3729267"
-    ],
-    [
-      "21财经 · 港股通南向净买卖",
-      "https://finance.eastmoney.com/a/202612283965713198.html"
+      "华盛资讯 · 恒指及南向净买卖",
+      "https://www.hstong.com/news/detail/26122916310425877"
     ],
     [
       "株探 · 日经与东证主板广度",
-      "https://s.kabutan.jp/news/n202612281009/"
+      "https://s.kabutan.jp/news/n202612290937/"
     ],
     [
-      "韩国资本市场新闻 · KOSPI广度和净买卖",
-      "https://www.jabon.co.kr/news/articleView.html?idxno=10651"
+      "韩联社 · 韩国收盘及投资者净买卖",
+      "https://www.yna.co.kr/amp/view/AKR20261229134051008"
     ],
     [
-      "江原道民日报 · 韩国投资者净买卖复核",
-      "https://www.kado.net/news/curationView.html?idxno=2094141"
+      "路透社 · 28日美股成交与广度",
+      "https://www.thestandard.com.hk/finance/article/352550/Wall-Street-ends-lower-as-Cuba-attack-dampens-risk-appetite"
     ],
     [
-      "路透社 · 12月24日美股成交和广度",
-      "https://sa.marketscreener.com/news/wall-street-ends-higher-on-christmas-eve-on-trade-optimism-megacap-gains-ce7959dbdb8df321"
+      "路透社 · 29日美股盘前及芯片政策",
+      "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
     ],
     [
-      "路透社 · 芯片出口政策与美股盘前",
-      "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
+      "MarketWatch · 美国房价日历",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/housing-data-on-tap-as-fed-minutes-loom-dotYutIQYdM4BVYMlkYf"
     ],
     [
-      "印度斯坦时报 · 28日美债早盘",
-      "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-slip-as-10-year-yield-stays-above-5-fed-meeting-minutes-in-focus-101798455654386-amp.html"
+      "美联储 · 12月发布日历",
+      "https://www.federalreserve.gov/newsevents/2026-december.htm"
     ],
     [
-      "美国人口普查局 · 经济指标发布日历",
-      "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      "巴伦周刊 · 29日美债盘中收益率",
+      "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
     ],
     [
-      "日本央行 · 12月会议意见摘要",
-      "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1"
-    ],
-    [
-      "大全新能源 · 子公司终审公告",
-      "https://www.prnewswire.com/news-releases/daqo-new-energys-subsidiary-xinjiang-daqo-provides-update-on-final-judgement-of-its-litigation-event-302975234.html"
-    ],
-    [
-      "三阳商会 · 2027年2月财年前三季度财报",
-      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261228/20261228504330.pdf#page=1"
-    ],
-    [
-      "Kiplinger · 美股财报日历",
+      "Kiplinger · 本周美股财报日历",
       "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
     ],
     [
-      "路透社 · 原油与中东运输风险",
-      "https://au.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-4853853"
+      "标普道琼斯指数 · 成分调整更正公告",
+      "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
     ],
     [
-      "华尔街日报 · 比特币与加密股盘前",
-      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL"
+      "华尔街日报 · IonQ盘前表现",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026/card/stocks-to-watch-ionq-american-airlines-anthropic-HA1kuM8KIHaezc1YjsxB"
+    ],
+    [
+      "诺亚控股 · 美国业务公告",
+      "https://www.prnewswire.com/news-releases/noahs-us-fintech-platform-arkos-launches-access-to-business-banking-accounts-through-a-us-bank-partner-helping-companies-go-global-and-manage-funds-worldwide-302975769.html"
+    ],
+    [
+      "Pickles控股 · 2027年2月财年前三季财报",
+      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261229/20261229504773.pdf#page=1"
+    ],
+    [
+      "路透社 · 霍尔木兹海峡与油价",
+      "https://ca.marketscreener.com/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-ce7959d8d98df121"
+    ],
+    [
+      "TokenPost · 美国比特币现货ETF资金流",
+      "https://www.tokenpost.com/news/investing/83353"
     ],
     [
       "美国财政部 · 2026年每日国债收益率",
@@ -117,92 +131,120 @@
     ],
     [
       "Yahoo Finance · 纳斯达克100期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798588800"
     ],
     [
       "Yahoo Finance · 标普500期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798588800"
     ],
     [
       "Yahoo Finance · VIX",
-      "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&period1=1794268800&period2=1798588800"
     ],
     [
       "Yahoo Finance · WTI期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&period1=1794268800&period2=1798588800"
     ],
     [
       "Yahoo Finance · 美元指数",
-      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&period1=1794268800&period2=1798588800"
     ],
     [
       "Yahoo Finance · 比特币美元报价",
-      "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1794268800&period2=1798502400"
+      "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1794268800&period2=1798588800"
+    ],
+    [
+      "Yahoo Finance · IONQ日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/IONQ?interval=1d&period1=1794268800&period2=1798588800"
+    ],
+    [
+      "Yahoo Finance · QBTS日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/QBTS?interval=1d&period1=1794268800&period2=1798588800"
+    ],
+    [
+      "Yahoo Finance · RGTI日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/RGTI?interval=1d&period1=1794268800&period2=1798588800"
+    ],
+    [
+      "Yahoo Finance · 标普500日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=1794268800&period2=1798588800"
+    ],
+    [
+      "Yahoo Finance · IONQ盘前分时",
+      "https://query1.finance.yahoo.com/v8/finance/chart/IONQ?interval=5m&range=5d&includePrePost=true"
+    ],
+    [
+      "Yahoo Finance · QBTS盘前分时",
+      "https://query1.finance.yahoo.com/v8/finance/chart/QBTS?interval=5m&range=5d&includePrePost=true"
+    ],
+    [
+      "Yahoo Finance · RGTI盘前分时",
+      "https://query1.finance.yahoo.com/v8/finance/chart/RGTI?interval=5m&range=5d&includePrePost=true"
     ]
   ],
   "news": [
     [
+      "指数调整",
+      "标普道琼斯确认IonQ将于2027年1月4日开盘前取代EQH，纳入标普中盘400",
+      "指数基金调仓可能增加IONQ的短期买盘。若资金提前完成配置，生效前后可能出现获利回吐。",
+      "标普道琼斯指数",
+      "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
+    ],
+    [
       "行业政策",
-      "特朗普称将让对华先进芯片出口限制法案在未签署的情况下成为法律",
-      "路透社20:02报道，英伟达和英特尔盘前均跌2.7%，美光跌3.3%。许可收紧可能推迟交付，实际收入影响取决于执行细则。",
+      "对华先进芯片出口限制预期延续，英特尔、AMD和博通盘前走低",
+      "路透社报道，英特尔盘前一度跌1.1%，AMD和博通各跌0.6%。许可收紧可能影响交付，收入影响仍取决于执行细则。",
       "路透社",
-      "https://www.marketscreener.com/news/us-stock-futures-dip-as-china-chip-curbs-strikes-on-cuba-weigh-ce7959dbde8fff23"
-    ],
-    [
-      "全球股市",
-      "港股通南向净卖出4.03亿港元，阿里巴巴与腾讯买卖方向相反",
-      "南向净卖出阿里巴巴5.85亿港元，同时净买入腾讯2.87亿港元。科技股内部买卖分化，阿里巴巴美股开盘可能承压。",
-      "21财经",
-      "https://finance.eastmoney.com/a/202612283965713198.html"
-    ],
-    [
-      "宏观经济",
-      "美国定于北京时间21:30发布11月商品贸易及零售、批发库存初值",
-      "若库存增加伴随需求转弱，零售商清库存的压力可能上升。结合后续销售数据再判断沃尔玛等公司的利润率风险。",
-      "美国人口普查局",
-      "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892"
     ],
     [
       "美债汇率",
-      "美国早盘10年期国债收益率回落，仍高于5%",
-      "长债收益率微降有助于缓解成长股估值压力。若收益率再度走高，纳指100可能同时承受利率和芯片政策压力。",
-      "印度斯坦时报",
-      "https://www.hindustantimes.com/world-news/us-news/us-treasury-yields-slip-as-10-year-yield-stays-above-5-fed-meeting-minutes-in-focus-101798455654386-amp.html"
+      "美国10年期国债收益率盘中一度触及5.10%",
+      "长期融资成本上升，对依赖举债扩建数据中心的企业不利，也会增加纳指高估值股票的回调风险。",
+      "巴伦周刊",
+      "https://www.barrons.com/livecoverage/stock-market-news-today-122926/card/treasury-yields-rise-as-traders-hunt-for-clues-on-interest-rates-wqOsuWGFCJstAIvknlEf"
     ],
     [
-      "央行政策",
-      "日本央行公布12月会议意见，有委员支持等待消费改善，也有意见支持继续加息",
-      "若加息预期推动日元升值，丰田等出口商的海外盈利折算可能承压。意见摘要尚未确定下次加息时间。",
-      "日本央行",
-      "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf#page=1"
+      "宏观经济",
+      "美国10月Case-Shiller房价指数定于北京时间今晚22:00公布",
+      "若房价强于预期且长债收益率继续上行，购房负担可能加重，关注房屋建筑商DHI的订单预期。",
+      "MarketWatch",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/housing-data-on-tap-as-fed-minutes-loom-dotYutIQYdM4BVYMlkYf"
+    ],
+    [
+      "全球股市",
+      "韩国KOSPI反弹1.93%，个人转为净买入，外资仍净卖出",
+      "个人资金回流支持反弹，但外资卖出削弱了韩国科技股上涨对美股芯片板块的指示作用。",
+      "韩联社",
+      "https://www.yna.co.kr/amp/view/AKR20261229134051008"
     ],
     [
       "公司公告",
-      "大全新能源披露新疆大全终审需赔偿损失及律师费共2570万元人民币",
-      "终审金额低于上诉索赔额，降低了DQ的诉讼不确定性。评估当期盈利影响仍需核对已计提金额。",
-      "大全新能源（美通社）",
-      "https://www.prnewswire.com/news-releases/daqo-new-energys-subsidiary-xinjiang-daqo-provides-update-on-final-judgement-of-its-litigation-event-302975234.html"
+      "诺亚控股披露美国平台ArkOS与当地银行合作推出企业银行账户服务",
+      "新服务可能扩大NOAH的企业客户群，后续应看实际开户和收费情况，尚不能据此推算盈利。",
+      "诺亚控股（美通社）",
+      "https://www.prnewswire.com/news-releases/noahs-us-fintech-platform-arkos-launches-access-to-business-banking-accounts-through-a-us-bank-partner-helping-companies-go-global-and-manage-funds-worldwide-302975769.html"
     ],
     [
       "公司财报",
-      "日本三阳商会3月至11月销售额同比降2.7%，营业利润降68.2%",
-      "毛利率恢复至上年同期附近，费用下降仍未抵消销售下滑。三阳商会（东京8011）利润修复取决于冬装销售和折扣力度。",
-      "三阳商会",
-      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261228/20261228504330.pdf#page=1"
+      "日本Pickles控股3月至11月销售额同比降2.0%，营业利润降32.4%",
+      "营业利润下滑快于收入，东京上市的Pickles控股（2935）能否恢复利润率，比销售额单独回升更值得关注。",
+      "Pickles控股",
+      "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261229/20261229504773.pdf#page=1"
     ],
     [
       "商品",
-      "美方称打击古巴军事目标后油价冲高回落，市场仍关注霍尔木兹航运风险",
-      "古巴为石油净进口国，运输中断风险更多来自中东。若海峡通行受阻，航空公司燃油成本可能上升。",
+      "两艘油轮通过霍尔木兹海峡时在阿曼附近遇袭，亚洲早盘油价回升",
+      "若运输受阻推高油价，航空公司燃料成本可能上升。若通航保持稳定，原油风险溢价可能回落。",
       "路透社",
-      "https://au.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-4853853"
+      "https://ca.marketscreener.com/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-ce7959d8d98df121"
     ],
     [
       "加密资产",
-      "比特币一度跌破4.8万美元，Strategy和Coinbase盘前一度均跌超4%",
-      "比特币已回到4.8万美元上方。若再度跌破，MSTR持币价值将承压，COIN还需观察交易量能否抵消币价下行影响。",
-      "华尔街日报",
-      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026/card/stocks-to-watch-nvidia-strategy-carnival-s6abES05BE7cW7Y8MzbL"
+      "美国现货比特币ETF连续三个交易日净流入，28日净流入约1.48亿美元",
+      "IBIT吸收约7811万美元，但比特币仍在4.83万美元附近。ETF买盘未能阻止币价回落，MSTR仍有持币估值风险。",
+      "TokenPost",
+      "https://www.tokenpost.com/news/investing/83353"
     ]
   ]
 }
