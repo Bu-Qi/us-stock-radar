@@ -286,7 +286,15 @@
       "published": 1798462285,
       "symbols": [],
       "trades": []
+    },
+    {
+      "date": "2026-12-29",
+      "published": 1798547011,
+      "symbols": [
+        "IONQ"
+      ],
+      "trades": []
     }
   ],
-  "checked": 1798499494
+  "checked": 1798547025
 }
