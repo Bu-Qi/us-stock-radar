@@ -294,7 +294,15 @@
         "IONQ"
       ],
       "trades": []
+    },
+    {
+      "date": "2026-12-30",
+      "published": 1798633436,
+      "symbols": [
+        "FTNT"
+      ],
+      "trades": []
     }
   ],
-  "checked": 1798594500
+  "checked": 1798633463
 }
