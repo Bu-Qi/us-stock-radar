@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-30",
-  "title": "纳指期货领涨，网安股走强，美债收益率仍高",
-  "note": "截至北京时间12月30日20:22，美股正常交易，22:30开盘。风险偏好温和回升，但上涨集中。20:11延迟报价，纳指100期货28156.50、标普500期货7464.75，涨跌按各自前收计算。亚洲收盘，恒指涨1.01%，恒生科技仅涨0.37%，南向净买入18.32亿港元，其中农行、建行分别获净买入6.83亿、4.85亿港元。沪深300涨0.98%，但沪深京仅1365家上涨、4128家下跌，沪深成交12502亿元，增加856亿元。日经涨0.50%，东证主板748家涨、739家跌。韩国KOSPI跌1.16%，外资、机构分别净卖出2460亿和9193亿韩元，个人净买入11404亿韩元。美东29日标普跌0.34%，纳综指跌0.61%。谷歌披露安全事件后网安股走强，反证是美债收益率仍高、韩国两大存储芯片股均跌逾2.7%。涨跌家数和期货只反映市场情绪，美股盘前机构净买卖未核实。未来1至5个交易日仅观察FTNT。",
+  "date": "2026-12-31",
+  "title": "油价和美债收益率上行，铜矿股逆势走强",
+  "note": "截至北京时间12月31日20:23，美股今日正常交易，22:30开盘，明日元旦休市。美国市场风险偏好偏弱。美东30日标普500跌0.84%、纳综指跌0.83%、道指跌0.98%。北京时间31日20:04延迟报价，纳指100期货27662.50、标普500期货7357.50，涨跌按各自前收计算。美联储纪要显示几乎所有与会者认为可能仍需加息，油价上涨加大通胀风险。最强反证是A股放量普涨，沪深京4756家涨、709家跌，沪深成交13094亿元，增加592亿元。沪深300收3985.80点。港股半日市，恒指收22773.48点，恒生科技涨0.09%。南向成交净买入117.94亿港元，其中工行、农行分别获净买入16.62亿和15.53亿港元，买盘偏向银行。日本、韩国休市，涨跌幅留空。期指和涨跌家数仅反映情绪，美股盘前机构净买卖及当日重要美股财报未核实。",
   "markets": [
     [
       "沪深 300",
-      0.98
+      0.89
     ],
     [
       "恒生指数",
-      1.01
+      0.22
     ],
     [
       "日经 225",
-      0.5
+      null
     ],
     [
       "韩国 KOSPI",
-      -1.16
+      null
     ],
     [
       "纳指期货",
-      0.48
+      -0.56
     ],
     [
       "标普期货",
-      0.13
+      -0.46
     ]
   ],
-  "macro": "美国财政部美东12月29日日值，2年期4.85%（较28日持平），10年期5.07%（升3个基点）。MarketWatch北京时间30日18:51报道，10年期盘中5.082%（较市场前收升1.1个基点），2年期盘中值未核实。北京时间20:06 VIX为15.58（较Cboe前收升0.03点），20:11美元指数106.912（+0.10%）、WTI期货76.84美元/桶（-2.65%），均为延迟报价。20:21比特币约48644美元。北京时间31日03:00公布美联储12月会议纪要，2027年1月1日美股休市。",
+  "macro": "美国财政部美东12月30日日值，2年期4.83%（较29日降2个基点）、10年期5.06%（降1个基点）。巴伦周刊北京时间31日19:45报道，盘中2年期4.913%、10年期一度5.145%，分别比财政部上日日值高8.3和8.5个基点。延迟报价，20:04 WTI期货80.69美元/桶（+5.67%），20:06 VIX为17.84（较Cboe前收升1.02点），20:11美元指数107.07（+0.07%）。20:21比特币约50820美元。21:30关注美国初请失业金人数。",
   "stocks": [
     [
-      "FTNT",
-      "飞塔信息（Fortinet）",
+      "FCX",
+      "自由港麦克莫兰",
       [
-        91,
-        86,
-        75,
-        39
+        73,
+        94,
+        95,
+        32
       ],
-      "截至美东29日，FTNT近五个交易日涨6.60%，跑赢网安ETF CIBR（+2.24%）和标普500（+0.60%）。三季度收入同比增20%，谷歌披露Gemini代码失窃可能推动企业增加安全预算。北京时间20:19至20:20，FTNT盘前报214.50美元（+3.12%），CRWD、PANW均涨约3.2%。反证是行业消息尚未转化为公司新订单，FTNT本月截至29日已涨44.03%，上日成交432万股，仅为此前20日均量的66%。警惕跳空回落及美联储纪要推高利率。技术条件未验证，四项为主观评分。",
-      "美东9:45首根15分钟线收在前一交易日高点209.69美元上方，9:50的5分钟线收盘突破首15分钟高点，成交量超过前一根5分钟线，且CIBR较前收上涨，才确认。",
-      "首15分钟收盘不高于209.69美元或随后5分钟未满足条件，当日放弃。触发后若15分钟收盘跌回209.69美元下方，突破失效。"
+      "未来1至5个交易日观察美国铜价溢价能否持续。公司三季报显示，美国矿山铜销售通常按COMEX月均结算价定价，进口关税可能提高美国矿山的实际售价。北京时间20:21盘前FCX报55.51美元（+10.95%），铜矿ETF COPX涨6.06%，20:17南方铜业涨8.35%。反证是截至美东30日近五个交易日FCX跌1.52%，虽强于COPX（-2.75%），但落后标普500（+0.18%）。上日成交763万股，仅为此前20日均量的61%。海外矿山定价多参考伦敦铜价，单日急涨难以等比例转化为利润。警惕关税豁免、美国库存释放及长周末跳空。技术条件未验证，评分为主观判断。",
+      "美东9:45首根15分钟线收在55.51美元上方，成交量高于此前5个交易日同一时段均量，且COPX较前收58.60美元上涨，三项同时满足才确认。",
+      "首15分钟任一条件不满足，当日放弃。确认后若15分钟收盘跌破首15分钟低点，或COPX收于58.60美元下方，观察逻辑失效。"
     ]
   ],
   "sources": [
     [
-      "纳斯达克 · 年末休市公告",
-      "https://nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+      "英为财情 · 沪深300收盘",
+      "https://cn.investing.com/indices/csi300-historical-data"
     ],
     [
-      "纽交所 · 正常交易时段",
+      "澎湃新闻（东方财富）· A股成交和涨跌家数",
+      "https://finance.eastmoney.com/a/202612313969152582.html"
+    ],
+    [
+      "财联社 · 港股半日收盘",
+      "https://www.cls.cn/detail/2578238"
+    ],
+    [
+      "智通财经 · 南向成交净买入",
+      "https://hk.investing.com/news/stock-market-news/article-1824808"
+    ],
+    [
+      "日本交易所集团 · 休市日历",
+      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html"
+    ],
+    [
+      "韩国金融研究院 · 韩国交易所年末安排",
+      "https://www.kif.re.kr/KIF/Publication/OthersDetail.aspx?ControlNo=371144&NodeID=402&PageNo=1&ParentNodeID=0&SearchIndex=0&SearchText=&volumeID=0"
+    ],
+    [
+      "MarketWatch · 初请失业金日程与海外休市",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/only-one-piece-of-u-s-data-is-due-as-exchanges-pack-up-for-the-year-IGLcv65MpC5FgyNR1jCM"
+    ],
+    [
+      "美联储 · 12月会议纪要",
+      "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    ],
+    [
+      "国家统计局 · 12月采购经理指数",
+      "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+    ],
+    [
+      "白宫 · 精炼铜进口公告",
+      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    ],
+    [
+      "路透社（英为财情）· 中东风险与原油",
+      "https://au.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-4858759"
+    ],
+    [
+      "Farside Investors · 美国现货比特币ETF资金流",
+      "https://farside.co.uk/btc/"
+    ],
+    [
+      "巴伦周刊 · 美债早盘",
+      "https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/treasury-yields-higher-into-year-end-as-wall-street-reacts-to-hawkish-fed-minutes-R4iGg9HV7om3jzFrY0r4"
+    ],
+    [
+      "华尔街日报 · 铜价与关税",
+      "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/surprise-u-s-tariffs-jolt-copper-prices-Io8NmPbKNq2Gsh2ueQF2"
+    ],
+    [
+      "自由港麦克莫兰 · 三季报（SEC）",
+      "https://www.sec.gov/Archives/edgar/data/831259/000083125926000045/a3q2026exhibit991.htm"
+    ],
+    [
+      "美联社 · 美股前收",
+      "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+    ],
+    [
+      "纽交所 · 交易时间与元旦假期",
       "https://www.nyse.com/trade/hours-calendars"
     ],
     [
-      "英为财情 · 沪深300日线",
-      "https://hk.investing.com/indices/csi300-historical-data"
-    ],
-    [
-      "澎湃新闻 · A股成交及广度",
-      "https://m.thepaper.cn/newsDetail_forward_34815004"
-    ],
-    [
-      "智通财经 · 港股收盘",
-      "https://cn.investing.com/news/stock-market-news/article-3732040"
-    ],
-    [
-      "华盛资讯 · 南向资金",
-      "https://www.hstong.com/news/detail/26123016305860879"
-    ],
-    [
-      "日经QUICK新闻（野村证券）· 东京收盘",
-      "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users/nomura/Tse"
-    ],
-    [
-      "韩联社 · 韩国收盘与净买卖",
-      "https://www.yna.co.kr/amp/view/AKR20261230133751008"
-    ],
-    [
-      "路透社 · 29日美股收盘",
-      "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120"
-    ],
-    [
-      "路透社 · 美股盘前与网安股",
-      "https://za.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-4646410"
-    ],
-    [
-      "路透社 · 全球股市及美元",
-      "https://live.euronext.com/en/financial-news/world-stocks-dollar-steady-ahead-fed-minutes"
-    ],
-    [
-      "MarketWatch · 10年期美债盘中报价",
-      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes/card/treasury-losing-streak-leaves-benchmark-yields-eyeing-unwelcome-25-year-record-jwXoYUNye3GiXWOunSTl"
-    ],
-    [
-      "美联储 · 12月发布日历",
-      "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    ],
-    [
-      "经济参考报（新华网）· 2027年以旧换新",
-      "https://www.news.cn/tech/20261230/8c7e0b18729a4825a7a85d65a3b03852/c.html"
-    ],
-    [
-      "宜人智科 · 第三季度业绩公告",
-      "https://www.prnewswire.com/news-releases/yiren-digital-reports-third-quarter-2026-unaudited-financial-results-302975107.html"
-    ],
-    [
-      "路透社 · 原油库存及油价",
-      "https://live.euronext.com/en/financial-news/oil-falls-more-2-rising-us-inventories"
-    ],
-    [
-      "英为财情 · 比特币ETF资金流",
-      "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108"
-    ],
-    [
-      "Fortinet · 2026年第三季度业绩",
-      "https://investor.fortinet.com/news-releases/news-release-details/fortinet-reports-strong-third-quarter-2026-financial-results/"
+      "经济时报 · 除夕交易安排",
+      "https://m.economictimes.com/world/business/is-stock-market-open-new-years-eve-2026-nyse-nasdaq-bond-market-hours-january-4/articleshow/137168346.cms"
     ],
     [
       "美国财政部 · 每日国债收益率",
@@ -127,113 +127,110 @@
     ],
     [
       "Yahoo Finance · 纳指100期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 标普500期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · VIX",
-      "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · WTI期货",
-      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 美元指数",
-      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 比特币美元报价",
-      "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 标普500日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 纳斯达克综合指数日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&period1=1794268800&period2=1798675200"
+      "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
-      "Yahoo Finance · FTNT日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/FTNT?interval=1d&period1=1794268800&period2=1798675200"
+      "Yahoo Finance · FCX日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/FCX?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
-      "Yahoo Finance · CIBR日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/CIBR?interval=1d&period1=1794268800&period2=1798675200"
+      "Yahoo Finance · FCX盘前",
+      "https://query1.finance.yahoo.com/v8/finance/chart/FCX?interval=5m&range=5d&includePrePost=true"
     ],
     [
-      "Yahoo Finance · FTNT盘前",
-      "https://query1.finance.yahoo.com/v8/finance/chart/FTNT?interval=5m&range=5d&includePrePost=true"
+      "Yahoo Finance · SCCO日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/SCCO?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
-      "Yahoo Finance · PANW盘前",
-      "https://query1.finance.yahoo.com/v8/finance/chart/PANW?interval=5m&range=5d&includePrePost=true"
+      "Yahoo Finance · SCCO盘前",
+      "https://query1.finance.yahoo.com/v8/finance/chart/SCCO?interval=5m&range=5d&includePrePost=true"
     ],
     [
-      "Yahoo Finance · CRWD盘前",
-      "https://query1.finance.yahoo.com/v8/finance/chart/CRWD?interval=5m&range=5d&includePrePost=true"
+      "Yahoo Finance · COPX日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/COPX?interval=1d&period1=1794268800&period2=1798761600"
+    ],
+    [
+      "Yahoo Finance · COPX盘前",
+      "https://query1.finance.yahoo.com/v8/finance/chart/COPX?interval=5m&range=5d&includePrePost=true"
     ]
   ],
   "news": [
     [
-      "网络安全",
-      "谷歌披露两款Gemini模型代码遭窃，CRWD、PANW及FTNT盘前上涨",
-      "企业可能加快安全审查，但预算兑现需要时间。若板块高开后走弱，FTNT追涨风险加大。",
-      "路透社",
-      "https://za.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-4646410"
-    ],
-    [
       "宏观经济",
-      "美联储将于北京时间31日03:00公布12月8日至9日会议纪要",
-      "若更多委员支持继续加息，纳指高估值软件股可能承压。若分歧扩大，利率压力可能减轻。",
+      "美联储12月纪要显示，几乎所有与会者认为基准情景下可能需要进一步加息",
+      "利率预期上调会压低成长股估值。若初请失业金人数明显增加，市场可能重新评估加息节奏。",
       "美联储",
-      "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
     ],
     [
       "美债汇率",
-      "美国10年期国债收益率盘中升至5.082%",
-      "长债利率若保持在5%以上，依赖债务融资扩建数据中心的公司将面临更高的再融资成本。",
-      "MarketWatch",
-      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-up-dow-sp500-flat-tech-stronger-treasury-yield-up-fed-minutes/card/treasury-losing-streak-leaves-benchmark-yields-eyeing-unwelcome-25-year-record-jwXoYUNye3GiXWOunSTl"
+      "美国10年期国债收益率早盘一度触及5.145%",
+      "长期融资成本上升，靠举债扩建数据中心的企业面临更大压力，关注纳指对利率的反应。",
+      "巴伦周刊",
+      "https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/treasury-yields-higher-into-year-end-as-wall-street-reacts-to-hawkish-fed-minutes-R4iGg9HV7om3jzFrY0r4"
     ],
     [
       "全球股市",
-      "韩国股市年内收官，三星电子跌2.76%，SK海力士跌2.85%",
-      "韩国存储芯片股走弱，削弱了美股芯片板块反弹的海外支撑，关注美光能否跑赢纳指。",
-      "韩联社",
-      "https://www.yna.co.kr/amp/view/AKR20261230133751008"
+      "A股年末收官，沪深京上涨家数超过下跌家数六倍",
+      "成交额同步增加，说明反弹覆盖面较广。若美股中资股ETF KWEB未跟涨，海外投资者对这轮反弹的认可仍有限。",
+      "澎湃新闻（东方财富）",
+      "https://finance.eastmoney.com/a/202612313969152582.html"
+    ],
+    [
+      "中国经济",
+      "12月制造业PMI升至49.5%，综合PMI产出指数升至50.4%",
+      "制造业仍处于收缩区间，铜矿股若仅靠美国关税推动，全球需求对铜价的支撑可能不足。",
+      "国家统计局",
+      "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
     ],
     [
       "行业政策",
-      "中国2027年消费品以旧换新政策支持新购和换购新能源乘用车及新能源皮卡",
-      "补贴有望降低购车成本，利好比亚迪、理想等车企的需求预期，价格竞争可能抵消部分利润增量。",
-      "经济参考报（新华网）",
-      "https://www.news.cn/tech/20261230/8c7e0b18729a4825a7a85d65a3b03852/c.html"
-    ],
-    [
-      "公司财报",
-      "宜人智科三季度净亏损40.95亿元人民币，上年同期盈利3.176亿元",
-      "关联方应收款等拨备增加，YRD的资产回收能力值得关注。北京时间今晚21:00召开业绩电话会。",
-      "宜人智科（美通社）",
-      "https://www.prnewswire.com/news-releases/yiren-digital-reports-third-quarter-2026-unaudited-financial-results-302975107.html"
+      "美国宣布对公告范围内进口精炼铜自2027年元旦起征收15%关税，2028年升至30%",
+      "美国本土矿商FCX可能受益于纽约铜价溢价。使用进口铜的电缆企业若无法转嫁成本，毛利率可能下降。",
+      "美国白宫",
+      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
     ],
     [
       "商品",
-      "路透援引API数据称美国上周原油库存增加850万桶，WTI跌超2%",
-      "若美国能源信息署随后确认累库，油价可能继续承压，削弱美国页岩油生产商的收入预期。中东供应风险仍在。",
-      "路透社",
-      "https://live.euronext.com/en/financial-news/oil-falls-more-2-rising-us-inventories"
+      "路透报道美国正考虑再次打击伊朗，WTI在北京时间19:30涨6.2%",
+      "若供应风险持续，XOM等上游油企可能受益，航空公司面临燃油成本上升。若局势降温，油价涨幅可能迅速收窄。",
+      "路透社（英为财情）",
+      "https://au.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-4858759"
     ],
     [
       "加密资产",
-      "美国现货比特币ETF于29日净流出1262万美元，结束连续三日净流入",
-      "IBIT净流出1409万美元，富达FBTC净流入1353万美元。基金之间存在分化，单日流出对比特币的看空指示有限。",
-      "英为财情",
-      "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108"
+      "美东30日美国现货比特币ETF净流入5320万美元，FBTC流入5670万美元、IBIT流出870万美元",
+      "资金流入集中于单只产品，MSTR等比特币相关股票仍易受币价回落影响。",
+      "Farside Investors",
+      "https://farside.co.uk/btc/"
     ]
   ]
 }
