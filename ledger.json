@@ -302,7 +302,15 @@
         "FTNT"
       ],
       "trades": []
+    },
+    {
+      "date": "2026-12-31",
+      "published": 1798719865,
+      "symbols": [
+        "FCX"
+      ],
+      "trades": []
     }
   ],
-  "checked": 1798678734
+  "checked": 1798719878
 }
