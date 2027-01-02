@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "title": "元旦休市，节后关注油价与美债收益率",
-  "note": "截至北京时间1月1日20:50，美股、沪深、香港、日本、韩国及美国股指期货均休市，当日涨跌幅留空。美股下次常规开盘为1月4日22:30。美东12月31日标普500跌0.90%、纳综指跌0.96%、道指跌0.88%。纳指100、标普500期货年末分别报27493.25、7315.50，较30日日线收盘跌1.17%、1.03%。中东局势推高油价，美债收益率上行，风险偏好偏弱。纽交所、纳斯达克下跌与上涨家数比分别为2.53和2.05。反证是美股成交147.6亿股，只有近20个完整交易日均量的82%，节前抛压未获放量确认。12月31日沪深300涨0.89%，沪深京4756涨、709跌。恒指半日涨0.22%、恒生科技涨0.09%，南向成交净买入117.94亿港元。12月30日日经225涨0.50%，韩国KOSPI跌1.16%，外资与机构合计净卖出1.1657万亿韩元。涨跌家数与期货仅反映情绪，美股机构净买卖未核实。节后若油价回落、美债收益率下降且上涨家数占优，才支持风险偏好修复。",
+  "date": "2027-01-02",
+  "title": "美股周末休市，周一关注油价与芯片出口限制",
+  "note": "截至北京时间1月2日20:13，沪深、香港、东京、首尔、美股及美国股指期货均休市，当日涨跌幅留空。美股下次常规开盘为1月4日22:30。周末美以再度打击伊朗，美国收紧对华先进芯片出口限制，风险偏好偏弱。节前价格尚未反映周末消息。\n美东12月31日，标普500跌0.90%，纳综指跌0.96%。按相邻交易日日线收盘计算，纳指100期货跌1.17%，标普500期货跌1.03%。纽交所、纳斯达克下跌家数分别为上涨家数的2.53倍、2.05倍。反证是美股成交147.6亿股，仅为近20个完整交易日均量的82%，抛压未获放量确认。\n12月31日沪深300涨0.89%，沪深京4756涨、709跌。恒指半日涨0.22%，南向成交净买入117.94亿港元。12月30日日经225涨0.50%，韩国KOSPI跌1.16%，外资和机构均净卖出。涨跌家数和期指反映市场情绪，美股机构净买卖未核实。周一若油价与美债收益率回落、上涨家数占优且芯片股跑赢标普，才支持风险偏好修复。",
   "markets": [
     [
       "沪深 300",
@@ -28,184 +28,195 @@
       null
     ]
   ],
-  "macro": "以下均为2026年12月31日数据，元旦无新结算。美国财政部2年期4.98%、10年期5.21%，较30日均升15个基点。VIX收17.69，升0.87点。美元指数收107.44，涨0.41%。WTI期货结算80.87美元/桶，涨5.91%。北京时间1月5日23:00关注美国ISM制造业PMI和职位空缺，1月8日21:30关注非农就业。",
+  "macro": "美国市场2026年12月31日数据，元旦及周末无新结算。美国财政部2年期国债收益率4.98%、10年期5.21%，较12月30日均升15个基点。VIX收17.69，升0.87点（5.17%）。美元指数收107.44，涨0.41%。WTI期货结算80.87美元/桶，涨5.9%。周末场外报价不能替代期货结算价。北京时间1月5日23:00公布美国ISM制造业PMI和11月职位空缺，1月7日23:00公布ISM服务业PMI，1月8日21:30公布12月非农就业数据。",
   "stocks": [],
   "sources": [
     [
-      "纽交所 · 交易日历",
-      "https://www.nyse.com/trade/hours-calendars?source=post_page-----a58e840f111----------------------"
+      "纽交所 · 交易时间与假期",
+      "https://www.nyse.com/trade/hours-calendars"
     ],
     [
-      "CME · 元旦暂停结算",
+      "CME · 元旦结算安排",
       "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/new-years-eve-holiday-settlement-times-2027.pdf#page=1"
     ],
     [
-      "QuantVPS · 股指期货假期时段",
-      "https://www.quantvps.com/market-hours/futures"
-    ],
-    [
-      "上交所 · 元旦安排",
+      "上交所 · 元旦休市",
       "https://english.sse.com.cn/news/newsrelease/c/c_20261231_10842936.shtml"
     ],
     [
-      "深交所 · 元旦安排",
+      "深交所 · 元旦休市",
       "https://www.szse.cn/disclosure/notice/general/t20261223_624535.html"
     ],
     [
-      "港交所 · 休市日历",
-      "https://www.hkex.com.hk/News/HKEX-Calendar?sc_lang=en"
-    ],
-    [
-      "日本交易所集团 · 交易日历",
-      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html?from=jours-feries-bourse"
-    ],
-    [
-      "韩国金融研究院 · 韩国交易所安排",
-      "https://www.kif.re.kr/KIF/Publication/OthersDetail.aspx?ControlNo=371144&NodeID=402&PageNo=1&ParentNodeID=0&SearchIndex=0&SearchText=&volumeID=0"
-    ],
-    [
-      "路透社（SRN News）· 美股广度与成交量",
-      "https://srnnews.com/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/"
-    ],
-    [
-      "纳斯达克（RTTNews）· 美股收盘",
-      "https://www.nasdaq.com/articles/us-stocks-finish-2026-four-day-losing-streak-post-strong-yearly-gains"
-    ],
-    [
-      "澎湃新闻（东方财富）· A股广度",
-      "https://finance.eastmoney.com/a/202612313969152582.html"
-    ],
-    [
-      "英为财情 · 沪深300",
-      "https://cn.investing.com/indices/csi300-historical-data"
-    ],
-    [
-      "财联社 · 港股半日收市",
+      "财联社 · 港股半日收市与复市安排",
       "https://www.cls.cn/detail/2578238"
     ],
     [
-      "证券时报 · 南向资金",
+      "日本交易所集团 · 休市日历",
+      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html"
+    ],
+    [
+      "韩国金融研究院 · 韩国交易所年末安排",
+      "https://www.kif.re.kr/KIF/Publication/OthersDetail.aspx?ControlNo=371144&NodeID=402&PageNo=1&ParentNodeID=0&SearchIndex=0&SearchText=&volumeID=0"
+    ],
+    [
+      "路透社（SRN News）· 美股收盘与广度",
+      "https://srnnews.com/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/"
+    ],
+    [
+      "英为财情 · 沪深300历史数据",
+      "https://cn.investing.com/indices/csi300-historical-data"
+    ],
+    [
+      "澎湃新闻（东方财富）· 沪深京涨跌家数",
+      "https://finance.eastmoney.com/a/202612313969152582.html"
+    ],
+    [
+      "证券时报 · 港股南向成交",
       "https://www.stcn.com/article/detail/4404032.html"
     ],
     [
-      "株探 · 日股收盘",
+      "株探 · 东京市场收盘",
       "https://s.kabutan.jp/news/n202612300870/"
     ],
     [
-      "Weekly Today · 韩国股市资金与广度",
-      "https://www.weeklytoday.com/news/articleView.html?idxno=807403"
+      "NewsPim · 韩国股市与投资者净买卖",
+      "https://ir.newspim.com/news/view/20261230000994"
     ],
     [
-      "美国财政部 · 2026年每日收益率曲线",
-      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
-    ],
-    [
-      "Cboe · VIX",
-      "https://www.cboe.com/data/quotes/vix/metrics/"
-    ],
-    [
-      "英为财情 · 美元指数",
-      "https://cn.investing.com/indices/usdollar-historical-data?cid=1224074"
-    ],
-    [
-      "华尔街日报 · 原油结算",
-      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
-    ],
-    [
-      "白宫 · 精炼铜关税",
-      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
-    ],
-    [
-      "理想汽车 · 12月交付公告",
-      "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-december-2026-delivery-update"
-    ],
-    [
-      "华尔街日报 · 比特币行情",
-      "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993"
-    ],
-    [
-      "ISM · PMI日历",
-      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-    ],
-    [
-      "美国劳工统计局 · 1月数据日历",
-      "https://www.bls.gov/schedule/2027/01_sched_list.htm"
-    ],
-    [
-      "康尼格拉食品 · 财报安排",
-      "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
-    ],
-    [
-      "InsiderFinance · 三大期指最近报价",
-      "https://www.insiderfinance.io/stock-futures"
+      "Yahoo Finance · 纳指100期货日线",
+      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
       "Yahoo Finance · 标普500期货日线",
       "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=1d&period1=1794268800&period2=1798761600"
     ],
     [
-      "Yahoo Finance · 纳斯达克100期货日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&period1=1794268800&period2=1798761600"
+      "美国财政部 · 2026年每日国债收益率曲线",
+      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     ],
     [
-      "Yahoo Finance · 道指期货日线",
-      "https://query1.finance.yahoo.com/v8/finance/chart/YM=F?interval=1d&period1=1794268800&period2=1798761600"
+      "Cboe · VIX收盘",
+      "https://www.cboe.com/tradable-products/vix/"
+    ],
+    [
+      "英为财情 · 美元指数",
+      "https://cn.investing.com/indices/usdollar-historical-data?cid=1224074"
+    ],
+    [
+      "华尔街日报 · WTI期货结算",
+      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+    ],
+    [
+      "美联社 · 中东局势",
+      "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
+    ],
+    [
+      "路透社（MarketScreener）· 霍尔木兹海峡航运",
+      "https://sa.marketscreener.com/news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-ce7959d9df80f620"
+    ],
+    [
+      "路透社（MarketScreener）· 芯片出口限制",
+      "https://www.marketscreener.com/news/us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal-ce7959d9df81f425"
+    ],
+    [
+      "CoinDesk · 比特币周末行情",
+      "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+    ],
+    [
+      "金融快报 · 美债、美元与油价",
+      "https://www.financialexpress.com/market/global-markets/iran-war-escalates-how-fresh-us-israel-strikes-could-impact-oil-prices-and-global-markets/4424155/"
+    ],
+    [
+      "路透社（Business Recorder）· 美股周前瞻",
+      "https://www.brecorder.com/news/amp/40456397"
+    ],
+    [
+      "新华社 · 元旦铁路客流",
+      "https://www.news.cn/fortune/20270102/cde176ca09ad4dcda02c63054831bba0/c.html"
+    ],
+    [
+      "投资者商业日报 · 美股期货及交付日程",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-israel-launch-iran-attacks-meta-spacex-amazon-tesla-buy-points-2027/"
+    ],
+    [
+      "特斯拉 · 第四季度交付量市场预期",
+      "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026"
+    ],
+    [
+      "康尼格拉食品 · 财报日程",
+      "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
+    ],
+    [
+      "美国供应管理协会 · PMI发布日程",
+      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    ],
+    [
+      "美国劳工统计局 · 1月日程",
+      "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     ]
   ],
   "news": [
     [
       "全球股市",
-      "美股三大指数连续四个交易日下跌，纳综指有246只股票创52周新低",
-      "新低家数明显多于32只新高股。若复市后只有少数权重股反弹，纳指的回升仍可能缺乏支撑。",
-      "路透社（SRN News）",
-      "https://srnnews.com/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day/"
-    ],
-    [
-      "美债汇率",
-      "美国2年和10年期国债收益率年末均上升15个基点",
-      "长短端同步走高，提高企业融资成本，对依赖远期利润的成长股估值不利。",
-      "美国财政部",
-      "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
-    ],
-    [
-      "商品",
-      "美国可能再度打击伊朗的消息推动WTI年末上涨5.9%",
-      "高油价可能改善上游油企XOM的收入预期，同时增加航空公司燃油成本。若供应未受影响，涨幅可能回吐。",
-      "华尔街日报",
-      "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+      "美以再度打击伊朗，伊朗发动反击",
+      "美股休市期间冲突升级。若能源成本和避险需求同步上升，航空股与高估值科技股复市时可能承压。",
+      "美联社",
+      "https://apnews.com/article/3a8d6e7932bd765ac519cd7775c17223"
     ],
     [
       "行业政策",
-      "美国对公告涵盖的进口精炼铜自1月1日起加征15%关税",
-      "若美国铜价相对海外维持溢价，FCX的美国矿山可能受益。若进口提前备货或需求下降，溢价可能收窄。",
-      "美国白宫",
-      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+      "路透社报道，美国收紧对华先进芯片出口限制的法案已成为法律",
+      "芯片追踪要求可能增加NVDA、AMD的合规成本。ASML设备销售所受影响还取决于盟国执行细则。",
+      "路透社（MarketScreener）",
+      "https://www.marketscreener.com/news/us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal-ce7959d9df81f425"
     ],
     [
-      "公司公告",
-      "理想汽车1月1日公布12月交付41553辆，全年交付409264辆",
-      "交付量为估计LI四季度收入提供依据，车型组合和促销折扣仍会影响毛利率。",
-      "理想汽车",
-      "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-december-2026-delivery-update"
+      "商品",
+      "路透社援引彭博报道，美军暂停为穿越霍尔木兹海峡的商船提供安全支持",
+      "海峡是否出现持续断供仍待核实。若油轮通行减少，油价上涨可能利好XOM、增加达美航空燃油成本。若运输维持，油价风险溢价可能回落。",
+      "路透社（MarketScreener）",
+      "https://sa.marketscreener.com/news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-ce7959d9df80f620"
     ],
     [
       "加密资产",
-      "比特币年末一度升破51000美元后回落至50000美元以下",
-      "若反弹不能延续，持币企业MSTR复市时可能面临跳空风险。",
-      "华尔街日报",
-      "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993"
+      "北京时间1月2日上午，比特币一度跌至约46600美元",
+      "截至报道时已反弹至约47200美元。若跌势延续，持币企业MSTR复市时可能低开。周末币价不能直接推算股指跌幅。",
+      "CoinDesk",
+      "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     ],
     [
-      "宏观日历",
-      "元旦假期调整后，美国ISM制造业和服务业PMI分别于1月5日和7日发布",
-      "若价格分项回升且需求仍强，美债收益率可能继续上涨，增加纳斯达克100估值压力。",
-      "美国供应管理协会",
-      "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+      "美债汇率",
+      "美国10年期国债收益率年末超过5%，美元指数接近107.4",
+      "若油价上涨推高通胀预期，收益率和美元可能再升。长端利率走高会压低成长股估值，强美元也会增加新兴市场美元债偿付压力。",
+      "金融快报（The Financial Express）",
+      "https://www.financialexpress.com/market/global-markets/iran-war-escalates-how-fresh-us-israel-strikes-could-impact-oil-prices-and-global-markets/4424155/"
+    ],
+    [
+      "宏观经济",
+      "路透调查预计美国12月非农就业增加6.7万人，失业率4.1%",
+      "1月8日公布实际值。若就业和工资同时强于预期，短期美债收益率可能上行。若就业显著低于预期，银行和周期股面临需求走弱风险。",
+      "路透社（Business Recorder）",
+      "https://www.brecorder.com/news/amp/40456397"
+    ],
+    [
+      "消费",
+      "国铁集团公布元旦假期首日全国铁路发送旅客1724万人次",
+      "假期客流为携程集团TCOM的住宿和交通预订提供需求线索，平台订单占比及平均房价仍需验证。",
+      "新华社",
+      "https://www.news.cn/fortune/20270102/cde176ca09ad4dcda02c63054831bba0/c.html"
+    ],
+    [
+      "公司前瞻",
+      "《投资者商业日报》预计特斯拉将于1月4日公布四季度及全年交付量",
+      "特斯拉12月29日汇总的分析师四季度预期为481871辆，实际交付尚未公布。若低于预期且折扣加大，TSLA汽车业务利润率可能承压。",
+      "投资者商业日报",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-us-israel-launch-iran-attacks-meta-spacex-amazon-tesla-buy-points-2027/"
     ],
     [
       "财报前瞻",
       "康尼格拉食品将于1月6日发布2027财年第二季度业绩",
-      "关注CAG能否通过提价消化成本。若销量下滑，食品股的防御优势可能减弱。",
+      "关注CAG销量与毛利率能否同步企稳。若提价导致销量继续下降，食品股的防御性将受考验。",
       "康尼格拉食品",
       "https://www.conagrabrands.com/news-room/news-conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-prn-122975"
     ]
